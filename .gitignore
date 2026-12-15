@@ -1,0 +1,21 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node / Vite frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*

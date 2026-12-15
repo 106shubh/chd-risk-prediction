@@ -1,0 +1,41 @@
+{
+  "model": "LogisticRegression (L2)",
+  "C": 0.1,
+  "features": [
+    "male",
+    "age",
+    "cigsPerDay",
+    "sysBP",
+    "glucose"
+  ],
+  "target": "TenYearCHD",
+  "threshold": 0.16666666666666666,
+  "threshold_reason": "false negative assumed 5x as costly as false positive",
+  "n_train": 3392,
+  "n_test": 848,
+  "cv_metrics": {
+    "ROC-AUC": 0.7318,
+    "PR-AUC": 0.3576,
+    "Brier": 0.1153,
+    "sensitivity": 0.635,
+    "specificity": 0.7202,
+    "PPV": 0.2889,
+    "NPV": 0.9168
+  },
+  "test_metrics": {
+    "ROC-AUC": 0.7041,
+    "PR-AUC": 0.299,
+    "Brier": 0.1207,
+    "sensitivity": 0.5659,
+    "specificity": 0.7288,
+    "PPV": 0.2724,
+    "NPV": 0.9034
+  },
+  "raw_data_sha256": "2c0e57dc0361b420becf1facec0a054af06c420eae0ae2faf0fdc8591fadb018",
+  "versions": {
+    "python": "3.12.10",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  }
+}

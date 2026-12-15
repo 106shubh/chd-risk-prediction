@@ -1,0 +1,39 @@
+{
+  "selected_features": [
+    "male",
+    "age",
+    "cigsPerDay",
+    "sysBP",
+    "glucose"
+  ],
+  "method": "exhaustive best-subset logistic regression, BIC",
+  "subsets_tested": 32767,
+  "bootstrap_stability_percent": {
+    "male": 86.0,
+    "age": 100.0,
+    "cigsPerDay": 96.0,
+    "sysBP": 92.0,
+    "glucose": 84.0
+  },
+  "alternative_sets": {
+    "aic": [
+      "male",
+      "age",
+      "cigsPerDay",
+      "BPMeds",
+      "prevalentStroke",
+      "totChol",
+      "sysBP",
+      "glucose"
+    ],
+    "bic_plus_stroke_cholesterol": [
+      "male",
+      "age",
+      "cigsPerDay",
+      "sysBP",
+      "glucose",
+      "prevalentStroke",
+      "totChol"
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "project_title": "Heart Disease Prediction",
+  "subtitle": "Cardiovascular Risk Research Platform",
+  "academic_session": "2024-28",
+  "dataset": "Framingham Heart Study (N = 4,240, 15 original features, 15.2% 10-year CHD prevalence)",
+  "final_model": {
+    "model": "LogisticRegression (L2)",
+    "C": 0.1,
+    "features": [
+      "male",
+      "age",
+      "cigsPerDay",
+      "sysBP",
+      "glucose"
+    ],
+    "feature_labels": {
+      "male": "Male sex",
+      "age": "Age",
+      "cigsPerDay": "Cigarettes per day",
+      "sysBP": "Systolic BP",
+      "glucose": "Glucose"
+    },
+    "target": "TenYearCHD",
+    "threshold": 0.16666666666666666,
+    "threshold_reason": "Cost-based threshold (FN assumed 5x costlier than FP): 1 / (1 + 5) = 0.1667",
+    "n_train": 3392,
+    "n_test": 848,
+    "calibration_slope_oof": 1.0086,
+    "shap_base_log_odds": -1.972869,
+    "shap_base_probability": 0.122081,
+    "equation_intercept": -8.681315,
+    "equation_coefficients_original": {
+      "male": 0.428651,
+      "age": 0.067827,
+      "cigsPerDay": 0.020542,
+      "sysBP": 0.017715,
+      "glucose": 0.007637
+    },
+    "cv_metrics": {
+      "ROC-AUC": 0.7318,
+      "PR-AUC": 0.3576,
+      "Brier": 0.1153,
+      "Recall": 0.635,
+      "Specificity": 0.7202,
+      "Precision": 0.2889,
+      "NPV": 0.9168,
+      "F1-score": 0.3971,
+      "Accuracy": 0.7073
+    },
+    "test_metrics": {
+      "ROC-AUC": 0.7041,
+      "PR-AUC": 0.299,
+      "Brier": 0.1207,
+      "Recall": 0.5659,
+      "Specificity": 0.7288,
+      "Precision": 0.2724,
+      "NPV": 0.9034,
+      "F1-score": 0.3678,
+      "Accuracy": 0.704
+    },
+    "test_metrics_ci_low": {
+      "ROC-AUC": 0.6558,
+      "PR-AUC": 0.2353,
+      "Brier": 0.1052,
+      "Recall": 0.48,
+      "Specificity": 0.6961,
+      "Precision": 0.2191,
+      "NPV": 0.8796,
+      "F1-score": 0.3031,
+      "Accuracy": 0.6745
+    },
+    "test_metrics_ci_high": {
+      "ROC-AUC": 0.7487,
+      "PR-AUC": 0.3778,
+      "Brier": 0.1364,
+      "Recall": 0.65,
+      "Specificity": 0.7626,
+      "Precision": 0.3273,
+      "NPV": 0.9267,
+      "F1-score": 0.4279,
+      "Accuracy": 0.7347
+    },
+    "nested_cv_lr_auc": 0.7323,
+    "raw_data_sha256": "2c0e57dc0361b420becf1facec0a054af06c420eae0ae2faf0fdc8591fadb018",
+    "versions": {
+      "python": "3.12.7",
+      "scikit-learn": "1.7.1",
+      "numpy": "2.4.4",
+      "pandas": "2.2.3",
+      "xgboost": "3.4.1",
+      "shap": "0.54.1"
+    }
+  },
+  "objectives_matrix": [
+    {
+      "objective": "Objective 1: Optimal Risk Factor Selection",
+      "methodology": "Exhaustive 32,767-subset BIC search + 9-method consensus + 25x bootstrap stability (819,175 models) + in-fold k=1..15 CV",
+      "evidence": "Reduced 15 features to 5 (66.67% reduction); 84%-100% bootstrap stability; 5-feat CV AUC 0.7323 vs 15-feat 0.7320 (p=0.90)",
+      "finding": "Selected: Age, Systolic BP, Male Sex, Cigarettes/day, and Glucose. Excluded 10 redundant or ultra-sparse variables."
+    },
+    {
+      "objective": "Objective 2: Statistical Relationship Analysis",
+      "methodology": "Mann-Whitney U, Chi-square, Fisher exact with BH-FDR + Spearman/VIF + Multivariable Adjusted Logistic Regression",
+      "evidence": "13/15 univariately significant; 7 retain independent adjusted association; smokers 3.7 yrs younger (negative confounding)",
+      "finding": "Age (adj OR=1.78), Male (1.56), SysBP (1.36), Cigs/day (1.31), and Glucose (1.18) independently drive 10-year CHD odds."
+    },
+    {
+      "objective": "Objective 3: Machine Learning Classification",
+      "methodology": "Nested 5x5 CV + untouched 20% test evaluation comparing Logistic Regression, Random Forest, and XGBoost (5 vs 15 features)",
+      "evidence": "LR CV AUC 0.7318, Test AUC 0.7041 (95% CI 0.656-0.749), OOF calibration slope 1.01, overfit gap 0.0025",
+      "finding": "L2 Logistic Regression (C=0.1) matches or outperforms tree ensembles with superior calibration, lowest overfitting, and cost-based threshold 0.167."
+    },
+    {
+      "objective": "Objective 4: Explainable AI (SHAP)",
+      "methodology": "Exact shap.LinearExplainer in log-odds space across all 848 test patients + RF SHAP & LIME stability cross-checks",
+      "evidence": "Exact additivity verified; Age 38.5%, SysBP 23.0%, Male 16.1%, Cigs/day 15.7%, Glucose 6.7%; LR-RF Spearman 0.86-0.96 (except glucose 0.18)",
+      "finding": "SHAP attributions align closely with multivariable odds ratios and expose ~45% contribution from modifiable factors."
+    }
+  ],
+  "limitations": [
+    "Moderate discrimination (Test ROC-AUC 0.704): designed as an educational/clinical screening aid, not a diagnostic replacement.",
+    "Younger age sensitivity gap: under the single 0.167 absolute threshold, sensitivity in ages 32-45 is low (~12%) because 10-year absolute baseline risk is low (6%).",
+    "Historical regional cohort: Framingham data comes from one Massachusetts town; external recalibration is required before deployment in other populations (e.g., India).",
+    "Missing clinical biomarkers: HDL/LDL cholesterol, family history, physical activity, and diet are absent from this teaching dataset.",
+    "Rare-condition exclusion: Prior stroke (22 training cases) is excluded from the ML score; clinical assessment is mandatory whenever prior stroke is reported.",
+    "Observational data: Statistical associations and SHAP contributions do not establish causal intervention effects."
+  ],
+  "future_scope": [
+    "External validation and recalibration on contemporary multi-ethnic cardiovascular cohorts.",
+    "Age-stratified relative risk percentiles alongside absolute 10-year probability.",
+    "Integration of lipid subfractions (HDL/LDL), HbA1c, and longitudinal blood pressure trajectories."
+  ],
+  "references": [
+    "Dawber TR, Meadors GF, Moore FE Jr. Epidemiological approaches to heart disease: the Framingham Study. Am J Public Health. 1951.",
+    "Lundberg SM, Lee SI. A unified approach to interpreting model predictions (SHAP). NeurIPS. 2017.",
+    "Nadeau C, Bengio Y. Inference for the generalization error (corrected paired t-test). Machine Learning. 2003.",
+    "Vickers AJ, Elkin EB. Decision curve analysis: a novel method for evaluating prediction models. Med Decis Making. 2006."
+  ]
+}

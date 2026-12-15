@@ -1,0 +1,600 @@
+{
+  "imputation_mae": [
+    {
+      "method": "Simple Mean",
+      "glucose": 12.353,
+      "totChol": 34.505,
+      "BMI": 3.206,
+      "cigsPerDay": 11.709
+    },
+    {
+      "method": "Median / Mode",
+      "glucose": 11.951,
+      "totChol": 34.386,
+      "BMI": 3.19,
+      "cigsPerDay": 18.545
+    },
+    {
+      "method": "ClinicalImputer (selected)",
+      "glucose": 11.951,
+      "totChol": 34.386,
+      "BMI": 3.19,
+      "cigsPerDay": 7.945
+    },
+    {
+      "method": "Scaled KNN (k=15)",
+      "glucose": 11.776,
+      "totChol": 32.582,
+      "BMI": 2.928,
+      "cigsPerDay": 7.921
+    },
+    {
+      "method": "MICE (IterativeImputer)",
+      "glucose": 11.438,
+      "totChol": 32.186,
+      "BMI": 2.901,
+      "cigsPerDay": 7.662
+    }
+  ],
+  "imputation_cv": [
+    {
+      "method": "Simple Mean",
+      "LR ROC-AUC": 0.7309,
+      "LR AUC std": 0.0281,
+      "LR PR-AUC": 0.3589,
+      "LR Brier": 0.116,
+      "RF ROC-AUC": 0.7238
+    },
+    {
+      "method": "Median / Mode",
+      "LR ROC-AUC": 0.7308,
+      "LR AUC std": 0.0279,
+      "LR PR-AUC": 0.3594,
+      "LR Brier": 0.116,
+      "RF ROC-AUC": 0.7239
+    },
+    {
+      "method": "ClinicalImputer (selected)",
+      "LR ROC-AUC": 0.7307,
+      "LR AUC std": 0.0282,
+      "LR PR-AUC": 0.3591,
+      "LR Brier": 0.116,
+      "RF ROC-AUC": 0.7216
+    },
+    {
+      "method": "Scaled KNN (k=15)",
+      "LR ROC-AUC": 0.7313,
+      "LR AUC std": 0.0282,
+      "LR PR-AUC": 0.3604,
+      "LR Brier": 0.1159,
+      "RF ROC-AUC": 0.7241
+    },
+    {
+      "method": "MICE (IterativeImputer)",
+      "LR ROC-AUC": 0.731,
+      "LR AUC std": 0.0283,
+      "LR PR-AUC": 0.3601,
+      "LR Brier": 0.116,
+      "RF ROC-AUC": 0.7246
+    },
+    {
+      "method": "Delete incomplete rows",
+      "LR ROC-AUC": 0.7309,
+      "LR AUC std": 0.0264,
+      "LR PR-AUC": 0.3596,
+      "LR Brier": 0.1161,
+      "RF ROC-AUC": 0.72
+    }
+  ],
+  "outlier_cv": [
+    {
+      "method": "Keep outliers + StandardScaler (selected)",
+      "LR ROC-AUC": 0.7307,
+      "LR AUC std": 0.0282,
+      "LR PR-AUC": 0.3591,
+      "LR Brier": 0.116,
+      "RF ROC-AUC": 0.7216
+    },
+    {
+      "method": "Keep outliers + RobustScaler",
+      "LR ROC-AUC": 0.7308,
+      "LR AUC std": 0.028,
+      "LR PR-AUC": 0.3594,
+      "LR Brier": 0.116,
+      "RF ROC-AUC": 0.7216
+    },
+    {
+      "method": "Winsorize (1% / 99%) + StandardScaler",
+      "LR ROC-AUC": 0.73,
+      "LR AUC std": 0.0292,
+      "LR PR-AUC": 0.3526,
+      "LR Brier": 0.1165,
+      "RF ROC-AUC": 0.7217
+    },
+    {
+      "method": "Log1p skewed + StandardScaler",
+      "LR ROC-AUC": 0.7298,
+      "LR AUC std": 0.0281,
+      "LR PR-AUC": 0.3542,
+      "LR Brier": 0.1163,
+      "RF ROC-AUC": 0.7216
+    },
+    {
+      "method": "Delete IQR outliers (train)",
+      "LR ROC-AUC": 0.7267,
+      "LR AUC std": 0.0286,
+      "LR PR-AUC": 0.3488,
+      "LR Brier": 0.117,
+      "RF ROC-AUC": 0.7167
+    }
+  ],
+  "outlier_deletion_loss": {
+    "rows_pct": 12.1,
+    "chd_pct": 23.0
+  },
+  "smote_leakage_demo": [
+    {
+      "Method": "INVALID: SMOTE before split (data leakage)",
+      "Valid": false,
+      "Accuracy": 0.9192,
+      "ROC-AUC": 0.9715,
+      "Recall": 0.8877
+    },
+    {
+      "Method": "VALID: SMOTE inside each training fold",
+      "Valid": true,
+      "Accuracy": 0.8376,
+      "ROC-AUC": 0.7042,
+      "Recall": 0.1709
+    }
+  ],
+  "imbalance_lr_comparison": [
+    {
+      "method": "No resampling (threshold 0.50)",
+      "ROC-AUC": 0.7312,
+      "PR-AUC": 0.3601,
+      "Recall": 0.0909,
+      "Precision": 0.709,
+      "F1-score": 0.1589,
+      "Brier": 0.1159,
+      "Mean pred risk": 0.1521,
+      "Recall @ top 35%": 0.6493
+    },
+    {
+      "method": "No resampling + Threshold 0.167 (Selected)",
+      "ROC-AUC": 0.7312,
+      "PR-AUC": 0.3601,
+      "Recall": 0.6365,
+      "Precision": 0.2867,
+      "F1-score": 0.3951,
+      "Brier": 0.1159,
+      "Mean pred risk": 0.1521,
+      "Recall @ top 35%": 0.6493
+    },
+    {
+      "method": "Class weights (balanced)",
+      "ROC-AUC": 0.7315,
+      "PR-AUC": 0.3548,
+      "Recall": 0.6823,
+      "Precision": 0.2726,
+      "F1-score": 0.3893,
+      "Brier": 0.2081,
+      "Mean pred risk": 0.4384,
+      "Recall @ top 35%": 0.6489
+    },
+    {
+      "method": "SMOTE (in-fold)",
+      "ROC-AUC": 0.7298,
+      "PR-AUC": 0.3489,
+      "Recall": 0.6812,
+      "Precision": 0.2691,
+      "F1-score": 0.3856,
+      "Brier": 0.2093,
+      "Mean pred risk": 0.436,
+      "Recall @ top 35%": 0.6423
+    },
+    {
+      "method": "SMOTE-NC (in-fold)",
+      "ROC-AUC": 0.6967,
+      "PR-AUC": 0.309,
+      "Recall": 0.6066,
+      "Precision": 0.2479,
+      "F1-score": 0.3518,
+      "Brier": 0.2096,
+      "Mean pred risk": 0.4187,
+      "Recall @ top 35%": 0.588
+    },
+    {
+      "method": "RandomOverSampler (in-fold)",
+      "ROC-AUC": 0.731,
+      "PR-AUC": 0.3545,
+      "Recall": 0.6816,
+      "Precision": 0.2729,
+      "F1-score": 0.3895,
+      "Brier": 0.2077,
+      "Mean pred risk": 0.4376,
+      "Recall @ top 35%": 0.6462
+    },
+    {
+      "method": "RandomUnderSampler (in-fold)",
+      "ROC-AUC": 0.7258,
+      "PR-AUC": 0.344,
+      "Recall": 0.6742,
+      "Precision": 0.2663,
+      "F1-score": 0.3815,
+      "Brier": 0.2122,
+      "Mean pred risk": 0.442,
+      "Recall @ top 35%": 0.6361
+    },
+    {
+      "method": "SMOTE + ENN (in-fold)",
+      "ROC-AUC": 0.7288,
+      "PR-AUC": 0.3315,
+      "Recall": 0.8318,
+      "Precision": 0.2237,
+      "F1-score": 0.3525,
+      "Brier": 0.3132,
+      "Mean pred risk": 0.5504,
+      "Recall @ top 35%": 0.6396
+    }
+  ],
+  "imbalance_tree_comparison": [
+    {
+      "method": "Random Forest \u2014 No resampling (0.167)",
+      "ROC-AUC": 0.7222,
+      "PR-AUC": 0.3411,
+      "Recall": 0.6573,
+      "Precision": 0.264,
+      "F1-score": 0.3764,
+      "Brier": 0.1175,
+      "Mean pred risk": 0.1522,
+      "Recall @ top 35%": 0.6301
+    },
+    {
+      "method": "Random Forest \u2014 Class weighted (0.50)",
+      "ROC-AUC": 0.7202,
+      "PR-AUC": 0.3443,
+      "Recall": 0.5272,
+      "Precision": 0.2878,
+      "F1-score": 0.3719,
+      "Brier": 0.1792,
+      "Mean pred risk": 0.3879,
+      "Recall @ top 35%": 0.6117
+    },
+    {
+      "method": "Random Forest \u2014 SMOTE (0.50)",
+      "ROC-AUC": 0.7111,
+      "PR-AUC": 0.329,
+      "Recall": 0.501,
+      "Precision": 0.2849,
+      "F1-score": 0.3627,
+      "Brier": 0.1755,
+      "Mean pred risk": 0.3742,
+      "Recall @ top 35%": 0.6029
+    },
+    {
+      "method": "Random Forest \u2014 SMOTE-NC (0.50)",
+      "ROC-AUC": 0.6966,
+      "PR-AUC": 0.2992,
+      "Recall": 0.5146,
+      "Precision": 0.2673,
+      "F1-score": 0.3514,
+      "Brier": 0.1829,
+      "Mean pred risk": 0.379,
+      "Recall @ top 35%": 0.5816
+    },
+    {
+      "method": "XGBoost \u2014 No resampling (0.167)",
+      "ROC-AUC": 0.7215,
+      "PR-AUC": 0.3433,
+      "Recall": 0.6282,
+      "Precision": 0.2725,
+      "F1-score": 0.3799,
+      "Brier": 0.1172,
+      "Mean pred risk": 0.1513,
+      "Recall @ top 35%": 0.6282
+    },
+    {
+      "method": "XGBoost \u2014 Class weighted (0.50)",
+      "ROC-AUC": 0.7212,
+      "PR-AUC": 0.3412,
+      "Recall": 0.6728,
+      "Precision": 0.2615,
+      "F1-score": 0.3765,
+      "Brier": 0.2047,
+      "Mean pred risk": 0.4281,
+      "Recall @ top 35%": 0.6379
+    },
+    {
+      "method": "XGBoost \u2014 SMOTE (0.50)",
+      "ROC-AUC": 0.7078,
+      "PR-AUC": 0.3185,
+      "Recall": 0.5447,
+      "Precision": 0.2662,
+      "F1-score": 0.3569,
+      "Brier": 0.1813,
+      "Mean pred risk": 0.3769,
+      "Recall @ top 35%": 0.5922
+    },
+    {
+      "method": "XGBoost \u2014 SMOTE-NC (0.50)",
+      "ROC-AUC": 0.6938,
+      "PR-AUC": 0.3015,
+      "Recall": 0.567,
+      "Precision": 0.254,
+      "F1-score": 0.3506,
+      "Brier": 0.1921,
+      "Mean pred risk": 0.387,
+      "Recall @ top 35%": 0.5796
+    }
+  ],
+  "class_balance_before_after": {
+    "original_train": {
+      "no_chd": 2877,
+      "chd": 515,
+      "chd_pct": 15.18
+    },
+    "smote_simulated_train": {
+      "no_chd": 2877,
+      "chd": 2877,
+      "chd_pct": 50.0
+    },
+    "decision": "Rejected resampling; kept natural 15.2% prevalence and applied validated threshold 0.167."
+  },
+  "threshold_exploration_oof": [
+    {
+      "Policy": "Cost 12:1 (0.077)",
+      "Threshold": 0.0769,
+      "Accuracy": 0.4207,
+      "Precision": 0.1946,
+      "Recall": 0.8971,
+      "Specificity": 0.3354,
+      "F1-score": 0.3198,
+      "ROC-AUC": 0.7318,
+      "PR-AUC": 0.3576,
+      "Brier": 0.1153,
+      "NPV": 0.9479,
+      "TN": 965,
+      "FP": 1912,
+      "FN": 53,
+      "TP": 462,
+      "pct_flagged": 69.9882
+    },
+    {
+      "Policy": "Cost 9:1 (0.100)",
+      "Threshold": 0.1,
+      "Accuracy": 0.5142,
+      "Precision": 0.2143,
+      "Recall": 0.8252,
+      "Specificity": 0.4585,
+      "F1-score": 0.3403,
+      "ROC-AUC": 0.7318,
+      "PR-AUC": 0.3576,
+      "Brier": 0.1153,
+      "NPV": 0.9361,
+      "TN": 1319,
+      "FP": 1558,
+      "FN": 90,
+      "TP": 425,
+      "pct_flagged": 58.4611
+    },
+    {
+      "Policy": "Youden's J",
+      "Threshold": 0.1451,
+      "Accuracy": 0.6616,
+      "Precision": 0.2681,
+      "Recall": 0.7107,
+      "Specificity": 0.6528,
+      "F1-score": 0.3894,
+      "ROC-AUC": 0.7318,
+      "PR-AUC": 0.3576,
+      "Brier": 0.1153,
+      "NPV": 0.9265,
+      "TN": 1878,
+      "FP": 999,
+      "FN": 149,
+      "TP": 366,
+      "pct_flagged": 40.2417
+    },
+    {
+      "Policy": "Cost 5:1 \u2014 Selected (0.167)",
+      "Threshold": 0.1667,
+      "Accuracy": 0.7073,
+      "Precision": 0.2889,
+      "Recall": 0.635,
+      "Specificity": 0.7202,
+      "F1-score": 0.3971,
+      "ROC-AUC": 0.7318,
+      "PR-AUC": 0.3576,
+      "Brier": 0.1153,
+      "NPV": 0.9168,
+      "TN": 2072,
+      "FP": 805,
+      "FN": 188,
+      "TP": 327,
+      "pct_flagged": 33.3726
+    },
+    {
+      "Policy": "Cost 4:1 (0.200)",
+      "Threshold": 0.2,
+      "Accuracy": 0.7553,
+      "Precision": 0.3175,
+      "Recall": 0.532,
+      "Specificity": 0.7953,
+      "F1-score": 0.3977,
+      "ROC-AUC": 0.7318,
+      "PR-AUC": 0.3576,
+      "Brier": 0.1153,
+      "NPV": 0.9047,
+      "TN": 2288,
+      "FP": 589,
+      "FN": 241,
+      "TP": 274,
+      "pct_flagged": 25.4422
+    },
+    {
+      "Policy": "Cost 2:1 (0.333)",
+      "Threshold": 0.3333,
+      "Accuracy": 0.8361,
+      "Precision": 0.4215,
+      "Recall": 0.2136,
+      "Specificity": 0.9475,
+      "F1-score": 0.2835,
+      "ROC-AUC": 0.7318,
+      "PR-AUC": 0.3576,
+      "Brier": 0.1153,
+      "NPV": 0.8706,
+      "TN": 2726,
+      "FP": 151,
+      "FN": 405,
+      "TP": 110,
+      "pct_flagged": 7.6946
+    },
+    {
+      "Policy": "Default (0.500)",
+      "Threshold": 0.5,
+      "Accuracy": 0.855,
+      "Precision": 0.7091,
+      "Recall": 0.0757,
+      "Specificity": 0.9944,
+      "F1-score": 0.1368,
+      "ROC-AUC": 0.7318,
+      "PR-AUC": 0.3576,
+      "Brier": 0.1153,
+      "NPV": 0.8574,
+      "TN": 2861,
+      "FP": 16,
+      "FN": 476,
+      "TP": 39,
+      "pct_flagged": 1.6215
+    }
+  ],
+  "decision_curve_oof": [
+    {
+      "threshold": 0.03,
+      "model_nb": 0.12584,
+      "treat_all_nb": 0.1256,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.05,
+      "model_nb": 0.11077,
+      "treat_all_nb": 0.10719,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.07,
+      "model_nb": 0.09531,
+      "treat_all_nb": 0.08799,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.09,
+      "model_nb": 0.08021,
+      "treat_all_nb": 0.06794,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.11,
+      "model_nb": 0.07078,
+      "treat_all_nb": 0.047,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.13,
+      "model_nb": 0.06327,
+      "treat_all_nb": 0.02509,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.15,
+      "model_nb": 0.05444,
+      "treat_all_nb": 0.00215,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.17,
+      "model_nb": 0.04754,
+      "treat_all_nb": -0.02189,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.19,
+      "model_nb": 0.04243,
+      "treat_all_nb": -0.04713,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.21,
+      "model_nb": 0.03213,
+      "treat_all_nb": -0.07364,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.23,
+      "model_nb": 0.02476,
+      "treat_all_nb": -0.10152,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.25,
+      "model_nb": 0.02015,
+      "treat_all_nb": -0.1309,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.27,
+      "model_nb": 0.01644,
+      "treat_all_nb": -0.16188,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.29,
+      "model_nb": 0.0099,
+      "treat_all_nb": -0.19461,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.31,
+      "model_nb": 0.00983,
+      "treat_all_nb": -0.22924,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.33,
+      "model_nb": 0.00949,
+      "treat_all_nb": -0.26593,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.35,
+      "model_nb": 0.0103,
+      "treat_all_nb": -0.30488,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.37,
+      "model_nb": 0.00878,
+      "treat_all_nb": -0.34631,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.39,
+      "model_nb": 0.00808,
+      "treat_all_nb": -0.39045,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.41,
+      "model_nb": 0.00735,
+      "treat_all_nb": -0.43758,
+      "treat_none_nb": 0.0
+    },
+    {
+      "threshold": 0.43,
+      "model_nb": 0.00923,
+      "treat_all_nb": -0.48802,
+      "treat_none_nb": 0.0
+    }
+  ]
+}

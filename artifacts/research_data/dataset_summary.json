@@ -1,0 +1,1992 @@
+{
+  "overview": {
+    "total_records": 4240,
+    "original_features": 15,
+    "selected_features_count": 5,
+    "feature_reduction_pct": 66.67,
+    "chd_cases": 644,
+    "no_chd_cases": 3596,
+    "chd_rate_pct": 15.19,
+    "no_chd_rate_pct": 84.81,
+    "duplicate_records": 0,
+    "rows_with_missing": 582,
+    "rows_with_missing_pct": 13.73,
+    "chd_in_missing_rows": 87,
+    "train_rows": 3392,
+    "train_chd": 515,
+    "test_rows": 848,
+    "test_chd": 129
+  },
+  "integrity_checks": [
+    {
+      "check": "Duplicate rows",
+      "rows": 0
+    },
+    {
+      "check": "Systolic BP <= Diastolic BP",
+      "rows": 0
+    },
+    {
+      "check": "Non-smoker with cigarettes > 0",
+      "rows": 0
+    },
+    {
+      "check": "Smoker with 0 cigarettes",
+      "rows": 0
+    },
+    {
+      "check": "On BP meds but not marked hypertensive",
+      "rows": 0
+    },
+    {
+      "check": "BP >= 140/90 at exam but not marked hypertensive",
+      "rows": 318
+    },
+    {
+      "check": "Glucose >= 200 but not marked diabetic",
+      "rows": 0
+    }
+  ],
+  "mar_diagnostics": [
+    {
+      "Column": "glucose",
+      "Missing n": 388,
+      "Missing %": 9.1509,
+      "Mean age (missing)": 49.0,
+      "Mean age (present)": 49.6386,
+      "p (age)": 0.1889,
+      "% male (missing)": 29.6392,
+      "% male (present)": 44.2627,
+      "p (sex)": 0.0,
+      "CHD % (missing)": 12.8866,
+      "CHD % (present)": 15.4206,
+      "p (CHD)": 0.207
+    },
+    {
+      "Column": "education",
+      "Missing n": 105,
+      "Missing %": 2.4764,
+      "Mean age (missing)": 50.6762,
+      "Mean age (present)": 49.5524,
+      "p (age)": 0.1893,
+      "% male (missing)": 50.4762,
+      "% male (present)": 42.7328,
+      "p (sex)": 0.1339,
+      "CHD % (missing)": 15.2381,
+      "CHD % (present)": 15.1874,
+      "p (CHD)": 1.0
+    },
+    {
+      "Column": "BPMeds",
+      "Missing n": 53,
+      "Missing %": 1.25,
+      "Mean age (missing)": 53.4906,
+      "Mean age (present)": 49.5307,
+      "p (age)": 0.0017,
+      "% male (missing)": 28.3019,
+      "% male (present)": 43.1096,
+      "p (sex)": 0.0355,
+      "CHD % (missing)": 20.7547,
+      "CHD % (present)": 15.1182,
+      "p (CHD)": 0.2488
+    },
+    {
+      "Column": "totChol",
+      "Missing n": 50,
+      "Missing %": 1.1792,
+      "Mean age (missing)": 51.48,
+      "Mean age (present)": 49.5575,
+      "p (age)": 0.151,
+      "% male (missing)": 14.0,
+      "% male (present)": 43.2697,
+      "p (sex)": 0.0,
+      "CHD % (missing)": 18.0,
+      "CHD % (present)": 15.1551,
+      "p (CHD)": 0.5526
+    },
+    {
+      "Column": "cigsPerDay",
+      "Missing n": 29,
+      "Missing %": 0.684,
+      "Mean age (missing)": 49.3448,
+      "Mean age (present)": 49.5818,
+      "p (age)": 0.9836,
+      "% male (missing)": 48.2759,
+      "% male (present)": 42.8877,
+      "p (sex)": 0.5769,
+      "CHD % (missing)": 6.8966,
+      "CHD % (present)": 15.2458,
+      "p (CHD)": 0.3
+    },
+    {
+      "Column": "BMI",
+      "Missing n": 19,
+      "Missing %": 0.4481,
+      "Mean age (missing)": 51.6316,
+      "Mean age (present)": 49.571,
+      "p (age)": 0.4555,
+      "% male (missing)": 26.3158,
+      "% male (present)": 42.9993,
+      "p (sex)": 0.1679,
+      "CHD % (missing)": 52.6316,
+      "CHD % (present)": 15.0201,
+      "p (CHD)": 0.0002
+    }
+  ],
+  "outliers_summary": [
+    {
+      "col": "cigsPerDay",
+      "Feature": "Cigarettes per day",
+      "IQR low": -30.0,
+      "IQR high": 50.0,
+      "IQR bounds": "-30.0 to 50.0",
+      "Min": 0.0,
+      "Max": 70.0,
+      "Outliers n": 7,
+      "CHD % in outliers": 0.0,
+      "CHD % in normal": 15.21
+    },
+    {
+      "col": "totChol",
+      "Feature": "Total cholesterol",
+      "IQR low": 120.5,
+      "IQR high": 348.5,
+      "IQR bounds": "120.5 to 348.5",
+      "Min": 107.0,
+      "Max": 600.0,
+      "Outliers n": 47,
+      "CHD % in outliers": 29.79,
+      "CHD % in normal": 14.98
+    },
+    {
+      "col": "sysBP",
+      "Feature": "Systolic BP",
+      "IQR low": 76.5,
+      "IQR high": 184.5,
+      "IQR bounds": "76.5 to 184.5",
+      "Min": 83.5,
+      "Max": 295.0,
+      "Outliers n": 102,
+      "CHD % in outliers": 42.16,
+      "CHD % in normal": 14.35
+    },
+    {
+      "col": "diaBP",
+      "Feature": "Diastolic BP",
+      "IQR low": 52.0,
+      "IQR high": 112.0,
+      "IQR bounds": "52.0 to 112.0",
+      "Min": 48.0,
+      "Max": 136.0,
+      "Outliers n": 64,
+      "CHD % in outliers": 46.88,
+      "CHD % in normal": 14.57
+    },
+    {
+      "col": "BMI",
+      "Feature": "BMI",
+      "IQR low": 15.64,
+      "IQR high": 35.52,
+      "IQR bounds": "15.6 to 35.5",
+      "Min": 15.54,
+      "Max": 56.8,
+      "Outliers n": 83,
+      "CHD % in outliers": 22.89,
+      "CHD % in normal": 14.99
+    },
+    {
+      "col": "heartRate",
+      "Feature": "Heart rate",
+      "IQR low": 45.5,
+      "IQR high": 105.5,
+      "IQR bounds": "45.5 to 105.5",
+      "Min": 44.0,
+      "Max": 143.0,
+      "Outliers n": 59,
+      "CHD % in outliers": 20.34,
+      "CHD % in normal": 15.09
+    },
+    {
+      "col": "glucose",
+      "Feature": "Glucose",
+      "IQR low": 47.0,
+      "IQR high": 111.0,
+      "IQR bounds": "47.0 to 111.0",
+      "Min": 40.0,
+      "Max": 394.0,
+      "Outliers n": 148,
+      "CHD % in outliers": 31.08,
+      "CHD % in normal": 14.46
+    }
+  ],
+  "features": [
+    {
+      "col": "male",
+      "label": "Male sex",
+      "type": "binary",
+      "unit": "0=Female, 1=Male",
+      "modifiable": "No",
+      "description": "Biological sex recorded at baseline examination.",
+      "selected": true,
+      "count": 4240,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "mean": 0.43,
+      "std": 0.5,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 1.0,
+      "max": 1.0,
+      "skew": 0.29,
+      "mean_chd": 0.53,
+      "mean_no_chd": 0.41,
+      "categories": [
+        {
+          "value": "0",
+          "count": 2420,
+          "chd_count": 301,
+          "chd_rate_pct": 12.44
+        },
+        {
+          "value": "1",
+          "count": 1820,
+          "chd_count": 343,
+          "chd_rate_pct": 18.85
+        }
+      ]
+    },
+    {
+      "col": "age",
+      "label": "Age",
+      "type": "continuous",
+      "unit": "years",
+      "modifiable": "No",
+      "description": "Participant age at baseline examination (32 to 70 years).",
+      "selected": true,
+      "count": 4240,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "mean": 49.58,
+      "std": 8.57,
+      "min": 32.0,
+      "q25": 42.0,
+      "median": 49.0,
+      "q75": 56.0,
+      "max": 70.0,
+      "skew": 0.23,
+      "mean_chd": 54.15,
+      "mean_no_chd": 48.76,
+      "histogram": [
+        {
+          "bin": "31.5-33.5",
+          "mid": 32.5,
+          "all": 6,
+          "chd": 0,
+          "no_chd": 6
+        },
+        {
+          "bin": "33.5-35.5",
+          "mid": 34.5,
+          "all": 60,
+          "chd": 2,
+          "no_chd": 58
+        },
+        {
+          "bin": "35.5-37.5",
+          "mid": 36.5,
+          "all": 176,
+          "chd": 7,
+          "no_chd": 169
+        },
+        {
+          "bin": "37.5-39.5",
+          "mid": 38.5,
+          "all": 314,
+          "chd": 14,
+          "no_chd": 300
+        },
+        {
+          "bin": "39.5-41.5",
+          "mid": 40.5,
+          "all": 366,
+          "chd": 26,
+          "no_chd": 340
+        },
+        {
+          "bin": "41.5-43.5",
+          "mid": 42.5,
+          "all": 339,
+          "chd": 27,
+          "no_chd": 312
+        },
+        {
+          "bin": "43.5-45.5",
+          "mid": 44.5,
+          "all": 328,
+          "chd": 30,
+          "no_chd": 298
+        },
+        {
+          "bin": "45.5-47.5",
+          "mid": 46.5,
+          "all": 323,
+          "chd": 39,
+          "no_chd": 284
+        },
+        {
+          "bin": "47.5-49.5",
+          "mid": 48.5,
+          "all": 305,
+          "chd": 45,
+          "no_chd": 260
+        },
+        {
+          "bin": "49.5-51.5",
+          "mid": 50.5,
+          "all": 286,
+          "chd": 52,
+          "no_chd": 234
+        },
+        {
+          "bin": "51.5-53.5",
+          "mid": 52.5,
+          "all": 288,
+          "chd": 55,
+          "no_chd": 233
+        },
+        {
+          "bin": "53.5-55.5",
+          "mid": 54.5,
+          "all": 277,
+          "chd": 42,
+          "no_chd": 235
+        },
+        {
+          "bin": "55.5-57.5",
+          "mid": 56.5,
+          "all": 246,
+          "chd": 53,
+          "no_chd": 193
+        },
+        {
+          "bin": "57.5-59.5",
+          "mid": 58.5,
+          "all": 236,
+          "chd": 61,
+          "no_chd": 175
+        },
+        {
+          "bin": "59.5-61.5",
+          "mid": 60.5,
+          "all": 221,
+          "chd": 51,
+          "no_chd": 170
+        },
+        {
+          "bin": "61.5-63.5",
+          "mid": 62.5,
+          "all": 209,
+          "chd": 57,
+          "no_chd": 152
+        },
+        {
+          "bin": "63.5-65.5",
+          "mid": 64.5,
+          "all": 150,
+          "chd": 41,
+          "no_chd": 109
+        },
+        {
+          "bin": "65.5-67.5",
+          "mid": 66.5,
+          "all": 83,
+          "chd": 32,
+          "no_chd": 51
+        },
+        {
+          "bin": "67.5-69.5",
+          "mid": 68.5,
+          "all": 25,
+          "chd": 9,
+          "no_chd": 16
+        },
+        {
+          "bin": "69.5-71.5",
+          "mid": 70.5,
+          "all": 2,
+          "chd": 1,
+          "no_chd": 1
+        }
+      ],
+      "boxplot": {
+        "no_chd": {
+          "min": 32.0,
+          "q1": 42.0,
+          "median": 48.0,
+          "q3": 55.0,
+          "max": 70.0
+        },
+        "chd": {
+          "min": 35.0,
+          "q1": 48.0,
+          "median": 55.0,
+          "q3": 61.0,
+          "max": 70.0
+        },
+        "iqr_low": 21.0,
+        "iqr_high": 77.0
+      }
+    },
+    {
+      "col": "education",
+      "label": "Education level",
+      "type": "ordinal",
+      "unit": "tier (1-4)",
+      "modifiable": "No",
+      "description": "Educational attainment level from 1 (some high school) to 4 (college degree).",
+      "selected": false,
+      "count": 4135,
+      "missing": 105,
+      "missing_pct": 2.48,
+      "mean": 1.98,
+      "std": 1.02,
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 2.0,
+      "q75": 3.0,
+      "max": 4.0,
+      "skew": 0.69,
+      "mean_chd": 1.85,
+      "mean_no_chd": 2.0,
+      "categories": [
+        {
+          "value": "1",
+          "count": 1720,
+          "chd_count": 323,
+          "chd_rate_pct": 18.78
+        },
+        {
+          "value": "2",
+          "count": 1253,
+          "chd_count": 147,
+          "chd_rate_pct": 11.73
+        },
+        {
+          "value": "3",
+          "count": 689,
+          "chd_count": 88,
+          "chd_rate_pct": 12.77
+        },
+        {
+          "value": "4",
+          "count": 473,
+          "chd_count": 70,
+          "chd_rate_pct": 14.8
+        }
+      ]
+    },
+    {
+      "col": "currentSmoker",
+      "label": "Current smoker",
+      "type": "binary",
+      "unit": "0=No, 1=Yes",
+      "modifiable": "Yes",
+      "description": "Indicator of whether the participant currently smokes cigarettes.",
+      "selected": false,
+      "count": 4240,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "mean": 0.49,
+      "std": 0.5,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 1.0,
+      "max": 1.0,
+      "skew": 0.02,
+      "mean_chd": 0.52,
+      "mean_no_chd": 0.49,
+      "categories": [
+        {
+          "value": "0",
+          "count": 2145,
+          "chd_count": 311,
+          "chd_rate_pct": 14.5
+        },
+        {
+          "value": "1",
+          "count": 2095,
+          "chd_count": 333,
+          "chd_rate_pct": 15.89
+        }
+      ]
+    },
+    {
+      "col": "cigsPerDay",
+      "label": "Cigarettes per day",
+      "type": "continuous",
+      "unit": "cigarettes/day",
+      "modifiable": "Yes",
+      "description": "Average number of cigarettes smoked per day.",
+      "selected": true,
+      "count": 4211,
+      "missing": 29,
+      "missing_pct": 0.68,
+      "mean": 9.01,
+      "std": 11.92,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 20.0,
+      "max": 70.0,
+      "skew": 1.25,
+      "mean_chd": 10.63,
+      "mean_no_chd": 8.71,
+      "histogram": [
+        {
+          "bin": "0.0-4.7",
+          "mid": 2.33,
+          "all": 2339,
+          "chd": 331,
+          "no_chd": 2008
+        },
+        {
+          "bin": "4.7-9.3",
+          "mid": 7.0,
+          "all": 292,
+          "chd": 33,
+          "no_chd": 259
+        },
+        {
+          "bin": "9.3-14.0",
+          "mid": 11.67,
+          "all": 154,
+          "chd": 22,
+          "no_chd": 132
+        },
+        {
+          "bin": "14.0-18.7",
+          "mid": 16.33,
+          "all": 230,
+          "chd": 39,
+          "no_chd": 191
+        },
+        {
+          "bin": "18.7-23.3",
+          "mid": 21.0,
+          "all": 742,
+          "chd": 121,
+          "no_chd": 621
+        },
+        {
+          "bin": "23.3-28.0",
+          "mid": 25.67,
+          "all": 55,
+          "chd": 12,
+          "no_chd": 43
+        },
+        {
+          "bin": "28.0-32.7",
+          "mid": 30.33,
+          "all": 219,
+          "chd": 41,
+          "no_chd": 178
+        },
+        {
+          "bin": "32.7-37.3",
+          "mid": 35.0,
+          "all": 22,
+          "chd": 5,
+          "no_chd": 17
+        },
+        {
+          "bin": "37.3-42.0",
+          "mid": 39.67,
+          "all": 81,
+          "chd": 23,
+          "no_chd": 58
+        },
+        {
+          "bin": "42.0-46.7",
+          "mid": 44.33,
+          "all": 59,
+          "chd": 12,
+          "no_chd": 47
+        },
+        {
+          "bin": "46.7-51.3",
+          "mid": 49.0,
+          "all": 6,
+          "chd": 1,
+          "no_chd": 5
+        },
+        {
+          "bin": "51.3-56.0",
+          "mid": 53.67,
+          "all": 0,
+          "chd": 0,
+          "no_chd": 0
+        },
+        {
+          "bin": "56.0-60.7",
+          "mid": 58.33,
+          "all": 11,
+          "chd": 2,
+          "no_chd": 9
+        },
+        {
+          "bin": "60.7-65.3",
+          "mid": 63.0,
+          "all": 0,
+          "chd": 0,
+          "no_chd": 0
+        },
+        {
+          "bin": "65.3-70.0",
+          "mid": 67.67,
+          "all": 1,
+          "chd": 0,
+          "no_chd": 1
+        }
+      ],
+      "boxplot": {
+        "no_chd": {
+          "min": 0.0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 20.0,
+          "max": 70.0
+        },
+        "chd": {
+          "min": 0.0,
+          "q1": 0.0,
+          "median": 2.5,
+          "q3": 20.0,
+          "max": 60.0
+        },
+        "iqr_low": -30.0,
+        "iqr_high": 50.0
+      }
+    },
+    {
+      "col": "BPMeds",
+      "label": "On BP medication",
+      "type": "binary",
+      "unit": "0=No, 1=Yes",
+      "modifiable": "Treatment",
+      "description": "Whether the participant was taking blood pressure medication.",
+      "selected": false,
+      "count": 4187,
+      "missing": 53,
+      "missing_pct": 1.25,
+      "mean": 0.03,
+      "std": 0.17,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 1.0,
+      "skew": 5.55,
+      "mean_chd": 0.06,
+      "mean_no_chd": 0.02,
+      "categories": [
+        {
+          "value": "0",
+          "count": 4063,
+          "chd_count": 592,
+          "chd_rate_pct": 14.57
+        },
+        {
+          "value": "1",
+          "count": 124,
+          "chd_count": 41,
+          "chd_rate_pct": 33.06
+        }
+      ]
+    },
+    {
+      "col": "prevalentStroke",
+      "label": "Previous stroke",
+      "type": "binary",
+      "unit": "0=No, 1=Yes",
+      "modifiable": "No",
+      "description": "History of stroke prior to baseline examination.",
+      "selected": false,
+      "count": 4240,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "mean": 0.01,
+      "std": 0.08,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 1.0,
+      "skew": 12.91,
+      "mean_chd": 0.02,
+      "mean_no_chd": 0.0,
+      "categories": [
+        {
+          "value": "0",
+          "count": 4215,
+          "chd_count": 633,
+          "chd_rate_pct": 15.02
+        },
+        {
+          "value": "1",
+          "count": 25,
+          "chd_count": 11,
+          "chd_rate_pct": 44.0
+        }
+      ]
+    },
+    {
+      "col": "prevalentHyp",
+      "label": "Hypertension",
+      "type": "binary",
+      "unit": "0=No, 1=Yes",
+      "modifiable": "Yes",
+      "description": "Diagnosed hypertension flag at baseline.",
+      "selected": false,
+      "count": 4240,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "mean": 0.31,
+      "std": 0.46,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 1.0,
+      "max": 1.0,
+      "skew": 0.82,
+      "mean_chd": 0.5,
+      "mean_no_chd": 0.28,
+      "categories": [
+        {
+          "value": "0",
+          "count": 2923,
+          "chd_count": 319,
+          "chd_rate_pct": 10.91
+        },
+        {
+          "value": "1",
+          "count": 1317,
+          "chd_count": 325,
+          "chd_rate_pct": 24.68
+        }
+      ]
+    },
+    {
+      "col": "diabetes",
+      "label": "Diabetes",
+      "type": "binary",
+      "unit": "0=No, 1=Yes",
+      "modifiable": "Partly",
+      "description": "Diagnosed diabetes mellitus flag at baseline.",
+      "selected": false,
+      "count": 4240,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "mean": 0.03,
+      "std": 0.16,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 1.0,
+      "skew": 6.0,
+      "mean_chd": 0.06,
+      "mean_no_chd": 0.02,
+      "categories": [
+        {
+          "value": "0",
+          "count": 4131,
+          "chd_count": 604,
+          "chd_rate_pct": 14.62
+        },
+        {
+          "value": "1",
+          "count": 109,
+          "chd_count": 40,
+          "chd_rate_pct": 36.7
+        }
+      ]
+    },
+    {
+      "col": "totChol",
+      "label": "Total cholesterol",
+      "type": "continuous",
+      "unit": "mg/dL",
+      "modifiable": "Yes",
+      "description": "Serum total cholesterol level.",
+      "selected": false,
+      "count": 4190,
+      "missing": 50,
+      "missing_pct": 1.18,
+      "mean": 236.7,
+      "std": 44.59,
+      "min": 107.0,
+      "q25": 206.0,
+      "median": 234.0,
+      "q75": 263.0,
+      "max": 696.0,
+      "skew": 0.87,
+      "mean_chd": 245.39,
+      "mean_no_chd": 235.15,
+      "histogram": [
+        {
+          "bin": "107.0-146.3",
+          "mid": 126.63,
+          "all": 19,
+          "chd": 5,
+          "no_chd": 14
+        },
+        {
+          "bin": "146.3-185.5",
+          "mid": 165.9,
+          "all": 453,
+          "chd": 49,
+          "no_chd": 404
+        },
+        {
+          "bin": "185.5-224.8",
+          "mid": 205.17,
+          "all": 1247,
+          "chd": 166,
+          "no_chd": 1081
+        },
+        {
+          "bin": "224.8-264.1",
+          "mid": 244.43,
+          "all": 1450,
+          "chd": 219,
+          "no_chd": 1231
+        },
+        {
+          "bin": "264.1-303.3",
+          "mid": 283.7,
+          "all": 717,
+          "chd": 130,
+          "no_chd": 587
+        },
+        {
+          "bin": "303.3-342.6",
+          "mid": 322.97,
+          "all": 234,
+          "chd": 49,
+          "no_chd": 185
+        },
+        {
+          "bin": "342.6-381.9",
+          "mid": 362.23,
+          "all": 51,
+          "chd": 12,
+          "no_chd": 39
+        },
+        {
+          "bin": "381.9-421.1",
+          "mid": 401.5,
+          "all": 13,
+          "chd": 1,
+          "no_chd": 12
+        },
+        {
+          "bin": "421.1-460.4",
+          "mid": 440.77,
+          "all": 3,
+          "chd": 2,
+          "no_chd": 1
+        },
+        {
+          "bin": "460.4-499.7",
+          "mid": 480.03,
+          "all": 1,
+          "chd": 1,
+          "no_chd": 0
+        },
+        {
+          "bin": "499.7-538.9",
+          "mid": 519.3,
+          "all": 0,
+          "chd": 0,
+          "no_chd": 0
+        },
+        {
+          "bin": "538.9-578.2",
+          "mid": 558.57,
+          "all": 0,
+          "chd": 0,
+          "no_chd": 0
+        },
+        {
+          "bin": "578.2-617.5",
+          "mid": 597.83,
+          "all": 1,
+          "chd": 1,
+          "no_chd": 0
+        },
+        {
+          "bin": "617.5-656.7",
+          "mid": 637.1,
+          "all": 0,
+          "chd": 0,
+          "no_chd": 0
+        },
+        {
+          "bin": "656.7-696.0",
+          "mid": 676.37,
+          "all": 1,
+          "chd": 0,
+          "no_chd": 1
+        }
+      ],
+      "boxplot": {
+        "no_chd": {
+          "min": 113.0,
+          "q1": 205.0,
+          "median": 232.0,
+          "q3": 261.0,
+          "max": 696.0
+        },
+        "chd": {
+          "min": 107.0,
+          "q1": 213.5,
+          "median": 241.0,
+          "q3": 272.0,
+          "max": 600.0
+        },
+        "iqr_low": 120.5,
+        "iqr_high": 348.5
+      }
+    },
+    {
+      "col": "sysBP",
+      "label": "Systolic BP",
+      "type": "continuous",
+      "unit": "mmHg",
+      "modifiable": "Yes",
+      "description": "Systolic blood pressure reading.",
+      "selected": true,
+      "count": 4240,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "mean": 132.35,
+      "std": 22.03,
+      "min": 83.5,
+      "q25": 117.0,
+      "median": 128.0,
+      "q75": 144.0,
+      "max": 295.0,
+      "skew": 1.15,
+      "mean_chd": 143.62,
+      "mean_no_chd": 130.34,
+      "histogram": [
+        {
+          "bin": "83.5-97.6",
+          "mid": 90.55,
+          "all": 55,
+          "chd": 4,
+          "no_chd": 51
+        },
+        {
+          "bin": "97.6-111.7",
+          "mid": 104.65,
+          "all": 575,
+          "chd": 40,
+          "no_chd": 535
+        },
+        {
+          "bin": "111.7-125.8",
+          "mid": 118.75,
+          "all": 1231,
+          "chd": 123,
+          "no_chd": 1108
+        },
+        {
+          "bin": "125.8-139.9",
+          "mid": 132.85,
+          "all": 1095,
+          "chd": 160,
+          "no_chd": 935
+        },
+        {
+          "bin": "139.9-154.0",
+          "mid": 146.95,
+          "all": 636,
+          "chd": 123,
+          "no_chd": 513
+        },
+        {
+          "bin": "154.0-168.1",
+          "mid": 161.05,
+          "all": 347,
+          "chd": 89,
+          "no_chd": 258
+        },
+        {
+          "bin": "168.1-182.2",
+          "mid": 175.15,
+          "all": 161,
+          "chd": 50,
+          "no_chd": 111
+        },
+        {
+          "bin": "182.2-196.3",
+          "mid": 189.25,
+          "all": 83,
+          "chd": 26,
+          "no_chd": 57
+        },
+        {
+          "bin": "196.3-210.4",
+          "mid": 203.35,
+          "all": 40,
+          "chd": 19,
+          "no_chd": 21
+        },
+        {
+          "bin": "210.4-224.5",
+          "mid": 217.45,
+          "all": 10,
+          "chd": 6,
+          "no_chd": 4
+        },
+        {
+          "bin": "224.5-238.6",
+          "mid": 231.55,
+          "all": 3,
+          "chd": 1,
+          "no_chd": 2
+        },
+        {
+          "bin": "238.6-252.7",
+          "mid": 245.65,
+          "all": 3,
+          "chd": 2,
+          "no_chd": 1
+        },
+        {
+          "bin": "252.7-266.8",
+          "mid": 259.75,
+          "all": 0,
+          "chd": 0,
+          "no_chd": 0
+        },
+        {
+          "bin": "266.8-280.9",
+          "mid": 273.85,
+          "all": 0,
+          "chd": 0,
+          "no_chd": 0
+        },
+        {
+          "bin": "280.9-295.0",
+          "mid": 287.95,
+          "all": 1,
+          "chd": 1,
+          "no_chd": 0
+        }
+      ],
+      "boxplot": {
+        "no_chd": {
+          "min": 83.5,
+          "q1": 116.0,
+          "median": 127.0,
+          "q3": 141.0,
+          "max": 243.0
+        },
+        "chd": {
+          "min": 83.5,
+          "q1": 125.0,
+          "median": 139.0,
+          "q3": 158.0,
+          "max": 295.0
+        },
+        "iqr_low": 76.5,
+        "iqr_high": 184.5
+      }
+    },
+    {
+      "col": "diaBP",
+      "label": "Diastolic BP",
+      "type": "continuous",
+      "unit": "mmHg",
+      "modifiable": "Yes",
+      "description": "Diastolic blood pressure reading.",
+      "selected": false,
+      "count": 4240,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "mean": 82.9,
+      "std": 11.91,
+      "min": 48.0,
+      "q25": 75.0,
+      "median": 82.0,
+      "q75": 90.0,
+      "max": 142.5,
+      "skew": 0.71,
+      "mean_chd": 86.98,
+      "mean_no_chd": 82.17,
+      "histogram": [
+        {
+          "bin": "48.0-54.3",
+          "mid": 51.15,
+          "all": 7,
+          "chd": 3,
+          "no_chd": 4
+        },
+        {
+          "bin": "54.3-60.6",
+          "mid": 57.45,
+          "all": 61,
+          "chd": 8,
+          "no_chd": 53
+        },
+        {
+          "bin": "60.6-66.9",
+          "mid": 63.75,
+          "all": 192,
+          "chd": 25,
+          "no_chd": 167
+        },
+        {
+          "bin": "66.9-73.2",
+          "mid": 70.05,
+          "all": 659,
+          "chd": 59,
+          "no_chd": 600
+        },
+        {
+          "bin": "73.2-79.5",
+          "mid": 76.35,
+          "all": 736,
+          "chd": 91,
+          "no_chd": 645
+        },
+        {
+          "bin": "79.5-85.8",
+          "mid": 82.65,
+          "all": 1047,
+          "chd": 137,
+          "no_chd": 910
+        },
+        {
+          "bin": "85.8-92.1",
+          "mid": 88.95,
+          "all": 743,
+          "chd": 123,
+          "no_chd": 620
+        },
+        {
+          "bin": "92.1-98.4",
+          "mid": 95.25,
+          "all": 390,
+          "chd": 82,
+          "no_chd": 308
+        },
+        {
+          "bin": "98.4-104.7",
+          "mid": 101.55,
+          "all": 193,
+          "chd": 51,
+          "no_chd": 142
+        },
+        {
+          "bin": "104.7-111.0",
+          "mid": 107.85,
+          "all": 124,
+          "chd": 26,
+          "no_chd": 98
+        },
+        {
+          "bin": "111.0-117.3",
+          "mid": 114.15,
+          "all": 38,
+          "chd": 16,
+          "no_chd": 22
+        },
+        {
+          "bin": "117.3-123.6",
+          "mid": 120.45,
+          "all": 26,
+          "chd": 11,
+          "no_chd": 15
+        },
+        {
+          "bin": "123.6-129.9",
+          "mid": 126.75,
+          "all": 10,
+          "chd": 6,
+          "no_chd": 4
+        },
+        {
+          "bin": "129.9-136.2",
+          "mid": 133.05,
+          "all": 12,
+          "chd": 5,
+          "no_chd": 7
+        },
+        {
+          "bin": "136.2-142.5",
+          "mid": 139.35,
+          "all": 2,
+          "chd": 1,
+          "no_chd": 1
+        }
+      ],
+      "boxplot": {
+        "no_chd": {
+          "min": 50.0,
+          "q1": 74.0,
+          "median": 81.0,
+          "q3": 88.0,
+          "max": 142.5
+        },
+        "chd": {
+          "min": 48.0,
+          "q1": 78.0,
+          "median": 85.5,
+          "q3": 95.0,
+          "max": 140.0
+        },
+        "iqr_low": 52.5,
+        "iqr_high": 112.5
+      }
+    },
+    {
+      "col": "BMI",
+      "label": "BMI",
+      "type": "continuous",
+      "unit": "kg/m^2",
+      "modifiable": "Yes",
+      "description": "Body mass index (weight in kg / height in m^2).",
+      "selected": false,
+      "count": 4221,
+      "missing": 19,
+      "missing_pct": 0.45,
+      "mean": 25.8,
+      "std": 4.08,
+      "min": 15.54,
+      "q25": 23.07,
+      "median": 25.4,
+      "q75": 28.04,
+      "max": 56.8,
+      "skew": 0.98,
+      "mean_chd": 26.53,
+      "mean_no_chd": 25.67,
+      "histogram": [
+        {
+          "bin": "15.5-18.3",
+          "mid": 16.92,
+          "all": 50,
+          "chd": 8,
+          "no_chd": 42
+        },
+        {
+          "bin": "18.3-21.0",
+          "mid": 19.67,
+          "all": 365,
+          "chd": 50,
+          "no_chd": 315
+        },
+        {
+          "bin": "21.0-23.8",
+          "mid": 22.42,
+          "all": 954,
+          "chd": 114,
+          "no_chd": 840
+        },
+        {
+          "bin": "23.8-26.5",
+          "mid": 25.17,
+          "all": 1248,
+          "chd": 175,
+          "no_chd": 1073
+        },
+        {
+          "bin": "26.5-29.3",
+          "mid": 27.92,
+          "all": 915,
+          "chd": 145,
+          "no_chd": 770
+        },
+        {
+          "bin": "29.3-32.0",
+          "mid": 30.67,
+          "all": 412,
+          "chd": 80,
+          "no_chd": 332
+        },
+        {
+          "bin": "32.0-34.8",
+          "mid": 33.42,
+          "all": 151,
+          "chd": 35,
+          "no_chd": 116
+        },
+        {
+          "bin": "34.8-37.5",
+          "mid": 36.17,
+          "all": 64,
+          "chd": 9,
+          "no_chd": 55
+        },
+        {
+          "bin": "37.5-40.3",
+          "mid": 38.92,
+          "all": 39,
+          "chd": 12,
+          "no_chd": 27
+        },
+        {
+          "bin": "40.3-43.0",
+          "mid": 41.67,
+          "all": 11,
+          "chd": 3,
+          "no_chd": 8
+        },
+        {
+          "bin": "43.0-45.8",
+          "mid": 44.42,
+          "all": 9,
+          "chd": 2,
+          "no_chd": 7
+        },
+        {
+          "bin": "45.8-48.5",
+          "mid": 47.17,
+          "all": 1,
+          "chd": 0,
+          "no_chd": 1
+        },
+        {
+          "bin": "48.5-51.3",
+          "mid": 49.92,
+          "all": 1,
+          "chd": 0,
+          "no_chd": 1
+        },
+        {
+          "bin": "51.3-54.0",
+          "mid": 52.67,
+          "all": 0,
+          "chd": 0,
+          "no_chd": 0
+        },
+        {
+          "bin": "54.0-56.8",
+          "mid": 55.42,
+          "all": 1,
+          "chd": 1,
+          "no_chd": 0
+        }
+      ],
+      "boxplot": {
+        "no_chd": {
+          "min": 15.54,
+          "q1": 23.01,
+          "median": 25.25,
+          "q3": 27.87,
+          "max": 51.28
+        },
+        "chd": {
+          "min": 15.96,
+          "q1": 23.5,
+          "median": 26.16,
+          "q3": 28.89,
+          "max": 56.8
+        },
+        "iqr_low": 15.62,
+        "iqr_high": 35.49
+      }
+    },
+    {
+      "col": "heartRate",
+      "label": "Heart rate",
+      "type": "continuous",
+      "unit": "bpm",
+      "modifiable": "Partly",
+      "description": "Resting heart rate in beats per minute.",
+      "selected": false,
+      "count": 4239,
+      "missing": 1,
+      "missing_pct": 0.02,
+      "mean": 75.88,
+      "std": 12.03,
+      "min": 44.0,
+      "q25": 68.0,
+      "median": 75.0,
+      "q75": 83.0,
+      "max": 143.0,
+      "skew": 0.64,
+      "mean_chd": 76.53,
+      "mean_no_chd": 75.76,
+      "histogram": [
+        {
+          "bin": "44.0-50.6",
+          "mid": 47.3,
+          "all": 32,
+          "chd": 2,
+          "no_chd": 30
+        },
+        {
+          "bin": "50.6-57.2",
+          "mid": 53.9,
+          "all": 117,
+          "chd": 16,
+          "no_chd": 101
+        },
+        {
+          "bin": "57.2-63.8",
+          "mid": 60.5,
+          "all": 450,
+          "chd": 61,
+          "no_chd": 389
+        },
+        {
+          "bin": "63.8-70.4",
+          "mid": 67.1,
+          "all": 935,
+          "chd": 152,
+          "no_chd": 783
+        },
+        {
+          "bin": "70.4-77.0",
+          "mid": 73.7,
+          "all": 977,
+          "chd": 140,
+          "no_chd": 837
+        },
+        {
+          "bin": "77.0-83.6",
+          "mid": 80.3,
+          "all": 706,
+          "chd": 106,
+          "no_chd": 600
+        },
+        {
+          "bin": "83.6-90.2",
+          "mid": 86.9,
+          "all": 581,
+          "chd": 87,
+          "no_chd": 494
+        },
+        {
+          "bin": "90.2-96.8",
+          "mid": 93.5,
+          "all": 219,
+          "chd": 44,
+          "no_chd": 175
+        },
+        {
+          "bin": "96.8-103.4",
+          "mid": 100.1,
+          "all": 132,
+          "chd": 16,
+          "no_chd": 116
+        },
+        {
+          "bin": "103.4-110.0",
+          "mid": 106.7,
+          "all": 31,
+          "chd": 5,
+          "no_chd": 26
+        },
+        {
+          "bin": "110.0-116.6",
+          "mid": 113.3,
+          "all": 44,
+          "chd": 12,
+          "no_chd": 32
+        },
+        {
+          "bin": "116.6-123.2",
+          "mid": 119.9,
+          "all": 9,
+          "chd": 2,
+          "no_chd": 7
+        },
+        {
+          "bin": "123.2-129.8",
+          "mid": 126.5,
+          "all": 3,
+          "chd": 0,
+          "no_chd": 3
+        },
+        {
+          "bin": "129.8-136.4",
+          "mid": 133.1,
+          "all": 1,
+          "chd": 0,
+          "no_chd": 1
+        },
+        {
+          "bin": "136.4-143.0",
+          "mid": 139.7,
+          "all": 2,
+          "chd": 0,
+          "no_chd": 2
+        }
+      ],
+      "boxplot": {
+        "no_chd": {
+          "min": 44.0,
+          "q1": 68.0,
+          "median": 75.0,
+          "q3": 83.0,
+          "max": 143.0
+        },
+        "chd": {
+          "min": 50.0,
+          "q1": 68.0,
+          "median": 75.0,
+          "q3": 85.0,
+          "max": 120.0
+        },
+        "iqr_low": 45.5,
+        "iqr_high": 105.5
+      }
+    },
+    {
+      "col": "glucose",
+      "label": "Glucose",
+      "type": "continuous",
+      "unit": "mg/dL",
+      "modifiable": "Yes",
+      "description": "Blood glucose concentration.",
+      "selected": true,
+      "count": 3852,
+      "missing": 388,
+      "missing_pct": 9.15,
+      "mean": 81.96,
+      "std": 23.95,
+      "min": 40.0,
+      "q25": 71.0,
+      "median": 78.0,
+      "q75": 87.0,
+      "max": 394.0,
+      "skew": 6.21,
+      "mean_chd": 89.01,
+      "mean_no_chd": 80.68,
+      "histogram": [
+        {
+          "bin": "40.0-63.6",
+          "mid": 51.8,
+          "all": 289,
+          "chd": 40,
+          "no_chd": 249
+        },
+        {
+          "bin": "63.6-87.2",
+          "mid": 75.4,
+          "all": 2695,
+          "chd": 380,
+          "no_chd": 2315
+        },
+        {
+          "bin": "87.2-110.8",
+          "mid": 99.0,
+          "all": 687,
+          "chd": 119,
+          "no_chd": 568
+        },
+        {
+          "bin": "110.8-134.4",
+          "mid": 122.6,
+          "all": 110,
+          "chd": 23,
+          "no_chd": 87
+        },
+        {
+          "bin": "134.4-158.0",
+          "mid": 146.2,
+          "all": 23,
+          "chd": 8,
+          "no_chd": 15
+        },
+        {
+          "bin": "158.0-181.6",
+          "mid": 169.8,
+          "all": 10,
+          "chd": 3,
+          "no_chd": 7
+        },
+        {
+          "bin": "181.6-205.2",
+          "mid": 193.4,
+          "all": 6,
+          "chd": 1,
+          "no_chd": 5
+        },
+        {
+          "bin": "205.2-228.8",
+          "mid": 217.0,
+          "all": 9,
+          "chd": 5,
+          "no_chd": 4
+        },
+        {
+          "bin": "228.8-252.4",
+          "mid": 240.6,
+          "all": 4,
+          "chd": 2,
+          "no_chd": 2
+        },
+        {
+          "bin": "252.4-276.0",
+          "mid": 264.2,
+          "all": 7,
+          "chd": 5,
+          "no_chd": 2
+        },
+        {
+          "bin": "276.0-299.6",
+          "mid": 287.8,
+          "all": 3,
+          "chd": 2,
+          "no_chd": 1
+        },
+        {
+          "bin": "299.6-323.2",
+          "mid": 311.4,
+          "all": 1,
+          "chd": 1,
+          "no_chd": 0
+        },
+        {
+          "bin": "323.2-346.8",
+          "mid": 335.0,
+          "all": 2,
+          "chd": 2,
+          "no_chd": 0
+        },
+        {
+          "bin": "346.8-370.4",
+          "mid": 358.6,
+          "all": 3,
+          "chd": 1,
+          "no_chd": 2
+        },
+        {
+          "bin": "370.4-394.0",
+          "mid": 382.2,
+          "all": 3,
+          "chd": 2,
+          "no_chd": 1
+        }
+      ],
+      "boxplot": {
+        "no_chd": {
+          "min": 40.0,
+          "q1": 71.0,
+          "median": 78.0,
+          "q3": 86.0,
+          "max": 386.0
+        },
+        "chd": {
+          "min": 40.0,
+          "q1": 72.0,
+          "median": 79.0,
+          "q3": 90.0,
+          "max": 394.0
+        },
+        "iqr_low": 47.0,
+        "iqr_high": 111.0
+      }
+    }
+  ],
+  "correlation_matrix": {
+    "order": [
+      "age",
+      "sysBP",
+      "diaBP",
+      "prevalentHyp",
+      "BPMeds",
+      "BMI",
+      "totChol",
+      "glucose",
+      "diabetes",
+      "prevalentStroke",
+      "heartRate",
+      "education",
+      "male",
+      "currentSmoker",
+      "cigsPerDay"
+    ],
+    "labels": [
+      "Age",
+      "Systolic BP",
+      "Diastolic BP",
+      "Hypertension",
+      "On BP medication",
+      "BMI",
+      "Total cholesterol",
+      "Glucose",
+      "Diabetes",
+      "Previous stroke",
+      "Heart rate",
+      "Education level",
+      "Male sex",
+      "Current smoker",
+      "Cigarettes per day"
+    ],
+    "values": [
+      [
+        1.0,
+        0.39,
+        0.2106,
+        0.308,
+        0.1148,
+        0.1431,
+        0.2901,
+        0.1072,
+        0.0982,
+        0.0582,
+        -0.0091,
+        -0.1804,
+        -0.0312,
+        -0.2169,
+        -0.2155
+      ],
+      [
+        0.39,
+        1.0,
+        0.7847,
+        0.6962,
+        0.2001,
+        0.3124,
+        0.2206,
+        0.113,
+        0.0883,
+        0.0595,
+        0.174,
+        -0.1281,
+        -0.028,
+        -0.1251,
+        -0.1071
+      ],
+      [
+        0.2106,
+        0.7847,
+        1.0,
+        0.614,
+        0.1783,
+        0.3647,
+        0.1837,
+        0.0397,
+        0.0472,
+        0.0466,
+        0.1728,
+        -0.0643,
+        0.0552,
+        -0.1099,
+        -0.0834
+      ],
+      [
+        0.308,
+        0.6962,
+        0.614,
+        1.0,
+        0.2567,
+        0.2777,
+        0.159,
+        0.0761,
+        0.0749,
+        0.0728,
+        0.1366,
+        -0.0866,
+        -0.0082,
+        -0.1072,
+        -0.0948
+      ],
+      [
+        0.1148,
+        0.2001,
+        0.1783,
+        0.2567,
+        1.0,
+        0.0866,
+        0.0652,
+        -0.0009,
+        0.0394,
+        0.0997,
+        0.0012,
+        -0.0058,
+        -0.0444,
+        -0.062,
+        -0.0601
+      ],
+      [
+        0.1431,
+        0.3124,
+        0.3647,
+        0.2777,
+        0.0866,
+        1.0,
+        0.1332,
+        0.0606,
+        0.0655,
+        -0.0041,
+        0.0521,
+        -0.1469,
+        0.1304,
+        -0.167,
+        -0.1351
+      ],
+      [
+        0.2901,
+        0.2206,
+        0.1837,
+        0.159,
+        0.0652,
+        0.1332,
+        1.0,
+        0.0244,
+        0.0275,
+        -0.0058,
+        0.0989,
+        -0.0321,
+        -0.0688,
+        -0.0569,
+        -0.0469
+      ],
+      [
+        0.1072,
+        0.113,
+        0.0397,
+        0.0761,
+        -0.0009,
+        0.0606,
+        0.0244,
+        1.0,
+        0.2213,
+        0.0104,
+        0.1052,
+        -0.011,
+        -0.0206,
+        -0.0678,
+        -0.0787
+      ],
+      [
+        0.0982,
+        0.0883,
+        0.0472,
+        0.0749,
+        0.0394,
+        0.0655,
+        0.0275,
+        0.2213,
+        1.0,
+        0.0099,
+        0.0445,
+        -0.0362,
+        0.0198,
+        -0.0345,
+        -0.0321
+      ],
+      [
+        0.0582,
+        0.0595,
+        0.0466,
+        0.0728,
+        0.0997,
+        -0.0041,
+        -0.0058,
+        0.0104,
+        0.0099,
+        1.0,
+        -0.0119,
+        -0.029,
+        0.0042,
+        -0.0281,
+        -0.0319
+      ],
+      [
+        -0.0091,
+        0.174,
+        0.1728,
+        0.1366,
+        0.0012,
+        0.0521,
+        0.0989,
+        0.1052,
+        0.0445,
+        -0.0119,
+        1.0,
+        -0.0517,
+        -0.1164,
+        0.0774,
+        0.085
+      ],
+      [
+        -0.1804,
+        -0.1281,
+        -0.0643,
+        -0.0866,
+        -0.0058,
+        -0.1469,
+        -0.0321,
+        -0.011,
+        -0.0362,
+        -0.029,
+        -0.0517,
+        1.0,
+        0.0013,
+        0.0228,
+        0.0148
+      ],
+      [
+        -0.0312,
+        -0.028,
+        0.0552,
+        -0.0082,
+        -0.0444,
+        0.1304,
+        -0.0688,
+        -0.0206,
+        0.0198,
+        0.0042,
+        -0.1164,
+        0.0013,
+        1.0,
+        0.2021,
+        0.2868
+      ],
+      [
+        -0.2169,
+        -0.1251,
+        -0.1099,
+        -0.1072,
+        -0.062,
+        -0.167,
+        -0.0569,
+        -0.0678,
+        -0.0345,
+        -0.0281,
+        0.0774,
+        0.0228,
+        0.2021,
+        1.0,
+        0.9332
+      ],
+      [
+        -0.2155,
+        -0.1071,
+        -0.0834,
+        -0.0948,
+        -0.0601,
+        -0.1351,
+        -0.0469,
+        -0.0787,
+        -0.0321,
+        -0.0319,
+        0.085,
+        0.0148,
+        0.2868,
+        0.9332,
+        1.0
+      ]
+    ]
+  }
+}

@@ -1,0 +1,1230 @@
+{
+  "odds_ratios": [
+    {
+      "col": "prevalentStroke",
+      "Factor": "Previous stroke",
+      "Unit of change": "Yes vs No (1 vs 0)",
+      "Crude OR": 5.6865,
+      "Crude CI low": 2.4523,
+      "Crude CI high": 13.1862,
+      "p (crude)": 0.0001,
+      "Age+Sex OR": 3.8838,
+      "p (age+sex)": 0.0028,
+      "Adjusted OR": 3.2549,
+      "95% CI low": 1.2804,
+      "95% CI high": 8.2743,
+      "p (adjusted)": 0.0132,
+      "VIF": 1.0168
+    },
+    {
+      "col": "age",
+      "Factor": "Age",
+      "Unit of change": "1 SD",
+      "Crude OR": 1.9778,
+      "Crude CI low": 1.7895,
+      "Crude CI high": 2.186,
+      "p (crude)": 0.0,
+      "Age+Sex OR": 2.0065,
+      "p (age+sex)": 0.0,
+      "Adjusted OR": 1.7836,
+      "95% CI low": 1.5848,
+      "95% CI high": 2.0072,
+      "p (adjusted)": 0.0,
+      "VIF": 1.3711
+    },
+    {
+      "col": "male",
+      "Factor": "Male sex",
+      "Unit of change": "Yes vs No (1 vs 0)",
+      "Crude OR": 1.5188,
+      "Crude CI low": 1.2584,
+      "Crude CI high": 1.8331,
+      "p (crude)": 0.0,
+      "Age+Sex OR": 1.6383,
+      "p (age+sex)": 0.0,
+      "Adjusted OR": 1.5647,
+      "95% CI low": 1.2531,
+      "95% CI high": 1.9537,
+      "p (adjusted)": 0.0001,
+      "VIF": 1.2046
+    },
+    {
+      "col": "BPMeds",
+      "Factor": "On BP medication",
+      "Unit of change": "Yes vs No (1 vs 0)",
+      "Crude OR": 3.3661,
+      "Crude CI low": 2.1969,
+      "Crude CI high": 5.1577,
+      "p (crude)": 0.0,
+      "Age+Sex OR": 2.5383,
+      "p (age+sex)": 0.0,
+      "Adjusted OR": 1.4948,
+      "95% CI low": 0.9212,
+      "95% CI high": 2.4256,
+      "p (adjusted)": 0.1036,
+      "VIF": 1.0944
+    },
+    {
+      "col": "sysBP",
+      "Factor": "Systolic BP",
+      "Unit of change": "1 SD",
+      "Crude OR": 1.7424,
+      "Crude CI low": 1.5967,
+      "Crude CI high": 1.9014,
+      "p (crude)": 0.0,
+      "Age+Sex OR": 1.5156,
+      "p (age+sex)": 0.0,
+      "Adjusted OR": 1.3579,
+      "95% CI low": 1.1432,
+      "95% CI high": 1.613,
+      "p (adjusted)": 0.0005,
+      "VIF": 3.784
+    },
+    {
+      "col": "cigsPerDay",
+      "Factor": "Cigarettes per day",
+      "Unit of change": "1 SD",
+      "Crude OR": 1.1425,
+      "Crude CI low": 1.045,
+      "Crude CI high": 1.2492,
+      "p (crude)": 0.0034,
+      "Age+Sex OR": 1.277,
+      "p (age+sex)": 0.0,
+      "Adjusted OR": 1.3087,
+      "95% CI low": 1.1224,
+      "95% CI high": 1.5259,
+      "p (adjusted)": 0.0006,
+      "VIF": 2.7308
+    },
+    {
+      "col": "glucose",
+      "Factor": "Glucose",
+      "Unit of change": "1 SD",
+      "Crude OR": 1.2893,
+      "Crude CI low": 1.1909,
+      "Crude CI high": 1.3958,
+      "p (crude)": 0.0,
+      "Age+Sex OR": 1.2254,
+      "p (age+sex)": 0.0,
+      "Adjusted OR": 1.1791,
+      "95% CI low": 1.0559,
+      "95% CI high": 1.3167,
+      "p (adjusted)": 0.0034,
+      "VIF": 1.6135
+    },
+    {
+      "col": "prevalentHyp",
+      "Factor": "Hypertension",
+      "Unit of change": "Yes vs No (1 vs 0)",
+      "Crude OR": 2.7051,
+      "Crude CI low": 2.2345,
+      "Crude CI high": 3.2749,
+      "p (crude)": 0.0,
+      "Age+Sex OR": 1.9648,
+      "p (age+sex)": 0.0,
+      "Adjusted OR": 1.1663,
+      "95% CI low": 0.8788,
+      "95% CI high": 1.548,
+      "p (adjusted)": 0.2868,
+      "VIF": 2.0559
+    },
+    {
+      "col": "diabetes",
+      "Factor": "Diabetes",
+      "Unit of change": "Yes vs No (1 vs 0)",
+      "Crude OR": 3.3375,
+      "Crude CI low": 2.1389,
+      "Crude CI high": 5.2077,
+      "p (crude)": 0.0,
+      "Age+Sex OR": 2.4,
+      "p (age+sex)": 0.0002,
+      "Adjusted OR": 1.1512,
+      "95% CI low": 0.5992,
+      "95% CI high": 2.2117,
+      "p (adjusted)": 0.6726,
+      "VIF": 1.5804
+    },
+    {
+      "col": "totChol",
+      "Factor": "Total cholesterol",
+      "Unit of change": "1 SD",
+      "Crude OR": 1.2804,
+      "Crude CI low": 1.17,
+      "Crude CI high": 1.4013,
+      "p (crude)": 0.0,
+      "Age+Sex OR": 1.1633,
+      "p (age+sex)": 0.0026,
+      "Adjusted OR": 1.1112,
+      "95% CI low": 1.0048,
+      "95% CI high": 1.2289,
+      "p (adjusted)": 0.04,
+      "VIF": 1.1095
+    },
+    {
+      "col": "diaBP",
+      "Factor": "Diastolic BP",
+      "Unit of change": "1 SD",
+      "Crude OR": 1.5096,
+      "Crude CI low": 1.3804,
+      "Crude CI high": 1.6509,
+      "p (crude)": 0.0,
+      "Age+Sex OR": 1.3734,
+      "p (age+sex)": 0.0,
+      "Adjusted OR": 1.016,
+      "95% CI low": 0.8681,
+      "95% CI high": 1.1891,
+      "p (adjusted)": 0.8431,
+      "VIF": 2.9923
+    },
+    {
+      "col": "education",
+      "Factor": "Education level",
+      "Unit of change": "1 SD",
+      "Crude OR": 0.8828,
+      "Crude CI low": 0.801,
+      "Crude CI high": 0.9729,
+      "p (crude)": 0.0119,
+      "Age+Sex OR": 0.9797,
+      "p (age+sex)": 0.681,
+      "Adjusted OR": 1.0099,
+      "95% CI low": 0.9118,
+      "95% CI high": 1.1186,
+      "p (adjusted)": 0.85,
+      "VIF": 1.0537
+    },
+    {
+      "col": "BMI",
+      "Factor": "BMI",
+      "Unit of change": "1 SD",
+      "Crude OR": 1.2155,
+      "Crude CI low": 1.1125,
+      "Crude CI high": 1.3281,
+      "p (crude)": 0.0,
+      "Age+Sex OR": 1.1299,
+      "p (age+sex)": 0.0116,
+      "Adjusted OR": 1.0066,
+      "95% CI low": 0.9058,
+      "95% CI high": 1.1186,
+      "p (adjusted)": 0.9029,
+      "VIF": 1.2271
+    },
+    {
+      "col": "currentSmoker",
+      "Factor": "Current smoker",
+      "Unit of change": "Yes vs No (1 vs 0)",
+      "Crude OR": 1.0721,
+      "Crude CI low": 0.8887,
+      "Crude CI high": 1.2933,
+      "p (crude)": 0.4671,
+      "Age+Sex OR": 1.3902,
+      "p (age+sex)": 0.0018,
+      "Adjusted OR": 0.9935,
+      "95% CI low": 0.7185,
+      "95% CI high": 1.3737,
+      "p (adjusted)": 0.9684,
+      "VIF": 2.5926
+    },
+    {
+      "col": "heartRate",
+      "Factor": "Heart rate",
+      "Unit of change": "1 SD",
+      "Crude OR": 1.0663,
+      "Crude CI low": 0.972,
+      "Crude CI high": 1.1697,
+      "p (crude)": 0.1743,
+      "Age+Sex OR": 1.107,
+      "p (age+sex)": 0.0375,
+      "Adjusted OR": 0.9687,
+      "95% CI low": 0.874,
+      "95% CI high": 1.0737,
+      "p (adjusted)": 0.5447,
+      "VIF": 1.0949
+    }
+  ],
+  "everyday_units": [
+    {
+      "col": "age",
+      "Change": "Age (+10 years)",
+      "OR": 1.9639,
+      "95% CI low": 1.7111,
+      "95% CI high": 2.254,
+      "p": 0.0
+    },
+    {
+      "col": "sysBP",
+      "Change": "Systolic BP (+20 mmHg)",
+      "OR": 1.3201,
+      "95% CI low": 1.1291,
+      "95% CI high": 1.5433,
+      "p": 0.0005
+    },
+    {
+      "col": "cigsPerDay",
+      "Change": "Cigarettes per day (+10 cigarettes/day)",
+      "OR": 1.2529,
+      "95% CI low": 1.1016,
+      "95% CI high": 1.425,
+      "p": 0.0006
+    },
+    {
+      "col": "glucose",
+      "Change": "Glucose (+20 mg/dL)",
+      "OR": 1.1543,
+      "95% CI low": 1.0485,
+      "95% CI high": 1.2708,
+      "p": 0.0034
+    },
+    {
+      "col": "totChol",
+      "Change": "Total cholesterol (+40 mg/dL)",
+      "OR": 1.1007,
+      "95% CI low": 1.0044,
+      "95% CI high": 1.2063,
+      "p": 0.04
+    },
+    {
+      "col": "BMI",
+      "Change": "BMI (+5 kg/m^2)",
+      "OR": 1.008,
+      "95% CI low": 0.8868,
+      "95% CI high": 1.1458,
+      "p": 0.9029
+    },
+    {
+      "col": "male",
+      "Change": "Biological Sex (Male vs Female)",
+      "OR": 1.5647,
+      "95% CI low": 1.2531,
+      "95% CI high": 1.9537,
+      "p": 0.0001
+    }
+  ],
+  "univariate_continuous": [
+    {
+      "col": "age",
+      "Factor": "Age",
+      "Mean CHD": 54.4951,
+      "Mean No-CHD": 48.7991,
+      "Median CHD": 55.0,
+      "Median No-CHD": 48.0,
+      "Effect size": 0.6841,
+      "Effect metric": "Cohen's d",
+      "p_raw": 0.0,
+      "Test": "Mann-Whitney U",
+      "p_fdr": 0.0
+    },
+    {
+      "col": "cigsPerDay",
+      "Factor": "Cigarettes per day",
+      "Mean CHD": 10.4776,
+      "Mean No-CHD": 8.7584,
+      "Median CHD": 1.0,
+      "Median No-CHD": 0.0,
+      "Effect size": 0.1442,
+      "Effect metric": "Cohen's d",
+      "p_raw": 0.0304,
+      "Test": "Mann-Whitney U",
+      "p_fdr": 0.0351
+    },
+    {
+      "col": "totChol",
+      "Factor": "Total cholesterol",
+      "Mean CHD": 246.5385,
+      "Mean No-CHD": 234.948,
+      "Median CHD": 241.0,
+      "Median No-CHD": 232.0,
+      "Effect size": 0.2633,
+      "Effect metric": "Cohen's d",
+      "p_raw": 0.0,
+      "Test": "Mann-Whitney U",
+      "p_fdr": 0.0
+    },
+    {
+      "col": "sysBP",
+      "Factor": "Systolic BP",
+      "Mean CHD": 144.266,
+      "Mean No-CHD": 130.3229,
+      "Median CHD": 139.5,
+      "Median No-CHD": 127.0,
+      "Effect size": 0.6496,
+      "Effect metric": "Cohen's d",
+      "p_raw": 0.0,
+      "Test": "Mann-Whitney U",
+      "p_fdr": 0.0
+    },
+    {
+      "col": "diaBP",
+      "Factor": "Diastolic BP",
+      "Mean CHD": 87.3291,
+      "Mean No-CHD": 82.0885,
+      "Median CHD": 85.5,
+      "Median No-CHD": 81.0,
+      "Effect size": 0.4462,
+      "Effect metric": "Cohen's d",
+      "p_raw": 0.0,
+      "Test": "Mann-Whitney U",
+      "p_fdr": 0.0
+    },
+    {
+      "col": "BMI",
+      "Factor": "BMI",
+      "Mean CHD": 26.5731,
+      "Mean No-CHD": 25.6956,
+      "Median CHD": 26.18,
+      "Median No-CHD": 25.23,
+      "Effect size": 0.2132,
+      "Effect metric": "Cohen's d",
+      "p_raw": 0.0,
+      "Test": "Mann-Whitney U",
+      "p_fdr": 0.0
+    },
+    {
+      "col": "heartRate",
+      "Factor": "Heart rate",
+      "Mean CHD": 76.5564,
+      "Mean No-CHD": 75.7727,
+      "Median CHD": 75.0,
+      "Median No-CHD": 75.0,
+      "Effect size": 0.0653,
+      "Effect metric": "Cohen's d",
+      "p_raw": 0.2794,
+      "Test": "Mann-Whitney U",
+      "p_fdr": 0.2993
+    },
+    {
+      "col": "glucose",
+      "Factor": "Glucose",
+      "Mean CHD": 89.2965,
+      "Mean No-CHD": 80.6084,
+      "Median CHD": 79.0,
+      "Median No-CHD": 78.0,
+      "Effect size": 0.3636,
+      "Effect metric": "Cohen's d",
+      "p_raw": 0.0018,
+      "Test": "Mann-Whitney U",
+      "p_fdr": 0.0023
+    }
+  ],
+  "univariate_categorical": [
+    {
+      "col": "male",
+      "Factor": "Male sex",
+      "Effect size": 0.0751,
+      "Effect metric": "Cramer's V",
+      "p_raw": 0.0,
+      "Test": "Chi-square",
+      "CHD % with": 18.2944,
+      "CHD % without": 12.8483,
+      "p_fdr": 0.0
+    },
+    {
+      "col": "currentSmoker",
+      "Factor": "Current smoker",
+      "Effect size": 0.0125,
+      "Effect metric": "Cramer's V",
+      "p_raw": 0.467,
+      "Test": "Chi-square",
+      "CHD % with": 15.6381,
+      "CHD % without": 14.7417,
+      "p_fdr": 0.467
+    },
+    {
+      "col": "BPMeds",
+      "Factor": "On BP medication",
+      "Effect size": 0.1026,
+      "Effect metric": "Cramer's V",
+      "p_raw": 0.0,
+      "Test": "Chi-square",
+      "CHD % with": 36.4583,
+      "CHD % without": 14.4526,
+      "p_fdr": 0.0
+    },
+    {
+      "col": "prevalentStroke",
+      "Factor": "Previous stroke",
+      "Effect size": 0.0784,
+      "Effect metric": "Cramer's V",
+      "p_raw": 0.0001,
+      "Test": "Fisher exact",
+      "CHD % with": 50.0,
+      "CHD % without": 14.9555,
+      "p_fdr": 0.0002
+    },
+    {
+      "col": "prevalentHyp",
+      "Factor": "Hypertension",
+      "Effect size": 0.1796,
+      "Effect metric": "Cramer's V",
+      "p_raw": 0.0,
+      "Test": "Chi-square",
+      "CHD % with": 24.7863,
+      "CHD % without": 10.8593,
+      "p_fdr": 0.0
+    },
+    {
+      "col": "diabetes",
+      "Factor": "Diabetes",
+      "Effect size": 0.0963,
+      "Effect metric": "Cramer's V",
+      "p_raw": 0.0,
+      "Test": "Chi-square",
+      "CHD % with": 36.3636,
+      "CHD % without": 14.6186,
+      "p_fdr": 0.0
+    },
+    {
+      "col": "education",
+      "Factor": "Education level",
+      "Effect size": 0.0884,
+      "Effect metric": "Cramer's V",
+      "p_raw": 0.0,
+      "Test": "Chi-square",
+      "CHD % with": null,
+      "CHD % without": null,
+      "p_fdr": 0.0
+    }
+  ],
+  "smoking_paradox": {
+    "smoker_mean_age": 47.75,
+    "nonsmoker_mean_age": 51.51,
+    "by_age_group": [
+      {
+        "age_group": "32-40",
+        "non_smoker_pct": 2.59,
+        "smoker_pct": 5.4
+      },
+      {
+        "age_group": "41-50",
+        "non_smoker_pct": 8.55,
+        "smoker_pct": 11.88
+      },
+      {
+        "age_group": "51-60",
+        "non_smoker_pct": 17.24,
+        "smoker_pct": 25.29
+      },
+      {
+        "age_group": "61-70",
+        "non_smoker_pct": 28.4,
+        "smoker_pct": 31.91
+      }
+    ]
+  },
+  "dose_response": {
+    "age": [
+      {
+        "bin": "32-41",
+        "n": 727,
+        "chd": 32,
+        "rate_pct": 4.401650618982118,
+        "ci_low": 3.134935933393951,
+        "ci_high": 6.14771463355185
+      },
+      {
+        "bin": "41-46",
+        "n": 677,
+        "chd": 58,
+        "rate_pct": 8.567208271787297,
+        "ci_low": 6.685718513160052,
+        "ci_high": 10.916244068301289
+      },
+      {
+        "bin": "46-52",
+        "n": 716,
+        "chd": 126,
+        "rate_pct": 17.59776536312849,
+        "ci_low": 14.98349911300904,
+        "ci_high": 20.557862902987583
+      },
+      {
+        "bin": "52-58",
+        "n": 613,
+        "chd": 115,
+        "rate_pct": 18.76019575856444,
+        "ci_low": 15.867802359622072,
+        "ci_high": 22.041688884329496
+      },
+      {
+        "bin": "58-70",
+        "n": 659,
+        "chd": 184,
+        "rate_pct": 27.921092564491655,
+        "ci_low": 24.63147362597085,
+        "ci_high": 31.46662553069059
+      }
+    ],
+    "cigsPerDay": [
+      {
+        "bin": "0",
+        "n": 1723,
+        "chd": 254,
+        "rate_pct": 14.741729541497389,
+        "ci_low": 13.146217006921951,
+        "ci_high": 16.494110204717057
+      },
+      {
+        "bin": "1-10",
+        "n": 496,
+        "chd": 57,
+        "rate_pct": 11.491935483870968,
+        "ci_low": 8.976374762273087,
+        "ci_high": 14.599392461743207
+      },
+      {
+        "bin": "11-20",
+        "n": 775,
+        "chd": 122,
+        "rate_pct": 15.741935483870966,
+        "ci_low": 13.347578849065489,
+        "ci_high": 18.47423238270569
+      },
+      {
+        "bin": ">20",
+        "n": 375,
+        "chd": 80,
+        "rate_pct": 21.333333333333336,
+        "ci_low": 17.488594015804154,
+        "ci_high": 25.759433623705174
+      }
+    ],
+    "totChol": [
+      {
+        "bin": "107-200",
+        "n": 704,
+        "chd": 73,
+        "rate_pct": 10.369318181818182,
+        "ci_low": 8.328254707893562,
+        "ci_high": 12.840533437171986
+      },
+      {
+        "bin": "200-223",
+        "n": 650,
+        "chd": 93,
+        "rate_pct": 14.307692307692307,
+        "ci_low": 11.825304847207413,
+        "ci_high": 17.209479695685147
+      },
+      {
+        "bin": "223-244",
+        "n": 664,
+        "chd": 102,
+        "rate_pct": 15.36144578313253,
+        "ci_low": 12.8187282282274,
+        "ci_high": 18.30264887041969
+      },
+      {
+        "bin": "244-271",
+        "n": 683,
+        "chd": 109,
+        "rate_pct": 15.95900439238653,
+        "ci_low": 13.403933502104925,
+        "ci_high": 18.894853353539403
+      },
+      {
+        "bin": "271-600",
+        "n": 654,
+        "chd": 130,
+        "rate_pct": 19.877675840978593,
+        "ci_low": 16.998877014827045,
+        "ci_high": 23.108272706882506
+      }
+    ],
+    "sysBP": [
+      {
+        "bin": "83-114",
+        "n": 688,
+        "chd": 55,
+        "rate_pct": 7.994186046511628,
+        "ci_low": 6.193133413665867,
+        "ci_high": 10.261714350841787
+      },
+      {
+        "bin": "114-124",
+        "n": 711,
+        "chd": 66,
+        "rate_pct": 9.282700421940929,
+        "ci_low": 7.363002085197867,
+        "ci_high": 11.640016996095746
+      },
+      {
+        "bin": "124-133",
+        "n": 652,
+        "chd": 89,
+        "rate_pct": 13.650306748466257,
+        "ci_low": 11.227060112787681,
+        "ci_high": 16.499375350391723
+      },
+      {
+        "bin": "133-148",
+        "n": 676,
+        "chd": 117,
+        "rate_pct": 17.307692307692307,
+        "ci_low": 14.642644648748265,
+        "ci_high": 20.342197145583075
+      },
+      {
+        "bin": "148-295",
+        "n": 665,
+        "chd": 188,
+        "rate_pct": 28.270676691729324,
+        "ci_low": 24.980458684913337,
+        "ci_high": 31.81049734978481
+      }
+    ],
+    "diaBP": [
+      {
+        "bin": "48-73",
+        "n": 742,
+        "chd": 74,
+        "rate_pct": 9.973045822102426,
+        "ci_low": 8.018916730461248,
+        "ci_high": 12.339492824939716
+      },
+      {
+        "bin": "73-80",
+        "n": 807,
+        "chd": 97,
+        "rate_pct": 12.01982651796778,
+        "ci_low": 9.954224232475612,
+        "ci_high": 14.445300072613469
+      },
+      {
+        "bin": "80-84",
+        "n": 492,
+        "chd": 70,
+        "rate_pct": 14.227642276422763,
+        "ci_low": 11.417519241034205,
+        "ci_high": 17.592047478700298
+      },
+      {
+        "bin": "84-92",
+        "n": 711,
+        "chd": 111,
+        "rate_pct": 15.611814345991561,
+        "ci_low": 13.129411277478958,
+        "ci_high": 18.463812091696475
+      },
+      {
+        "bin": "92-136",
+        "n": 640,
+        "chd": 163,
+        "rate_pct": 25.46875,
+        "ci_low": 22.246572717025742,
+        "ci_high": 28.983657070421504
+      }
+    ],
+    "BMI": [
+      {
+        "bin": "16-23",
+        "n": 690,
+        "chd": 87,
+        "rate_pct": 12.608695652173912,
+        "ci_low": 10.337108264605554,
+        "ci_high": 15.294317554625108
+      },
+      {
+        "bin": "23-24",
+        "n": 662,
+        "chd": 79,
+        "rate_pct": 11.933534743202417,
+        "ci_low": 9.681012835052668,
+        "ci_high": 14.625292619002389
+      },
+      {
+        "bin": "24-26",
+        "n": 676,
+        "chd": 101,
+        "rate_pct": 14.940828402366865,
+        "ci_low": 12.451881450632735,
+        "ci_high": 17.82598056410269
+      },
+      {
+        "bin": "26-29",
+        "n": 671,
+        "chd": 102,
+        "rate_pct": 15.201192250372578,
+        "ci_low": 12.68322261845804,
+        "ci_high": 18.11533845156029
+      },
+      {
+        "bin": "29-57",
+        "n": 675,
+        "chd": 136,
+        "rate_pct": 20.14814814814815,
+        "ci_low": 17.295012038359765,
+        "ci_high": 23.339138282967845
+      }
+    ],
+    "heartRate": [
+      {
+        "bin": "44-65",
+        "n": 685,
+        "chd": 104,
+        "rate_pct": 15.182481751824817,
+        "ci_low": 12.689821968763916,
+        "ci_high": 18.06347490499998
+      },
+      {
+        "bin": "65-72",
+        "n": 741,
+        "chd": 110,
+        "rate_pct": 14.84480431848853,
+        "ci_low": 12.466343168721881,
+        "ci_high": 17.585885553226795
+      },
+      {
+        "bin": "72-78",
+        "n": 683,
+        "chd": 91,
+        "rate_pct": 13.323572474377746,
+        "ci_low": 10.97899158826536,
+        "ci_high": 16.07841102394498
+      },
+      {
+        "bin": "78-85",
+        "n": 662,
+        "chd": 102,
+        "rate_pct": 15.407854984894259,
+        "ci_low": 12.857977876160517,
+        "ci_high": 18.35687906423079
+      },
+      {
+        "bin": "85-143",
+        "n": 620,
+        "chd": 107,
+        "rate_pct": 17.258064516129032,
+        "ci_low": 14.48752656714514,
+        "ci_high": 20.431835674745642
+      }
+    ],
+    "glucose": [
+      {
+        "bin": "40-70",
+        "n": 727,
+        "chd": 100,
+        "rate_pct": 13.75515818431912,
+        "ci_low": 11.441312481959086,
+        "ci_high": 16.450025148177318
+      },
+      {
+        "bin": "70-75",
+        "n": 523,
+        "chd": 78,
+        "rate_pct": 14.91395793499044,
+        "ci_low": 12.117226658700357,
+        "ci_high": 18.222348206666254
+      },
+      {
+        "bin": "75-81",
+        "n": 602,
+        "chd": 90,
+        "rate_pct": 14.950166112956811,
+        "ci_low": 12.32431097590056,
+        "ci_high": 18.020502199901618
+      },
+      {
+        "bin": "81-89",
+        "n": 608,
+        "chd": 82,
+        "rate_pct": 13.486842105263158,
+        "ci_low": 10.999794533178042,
+        "ci_high": 16.432386859727803
+      },
+      {
+        "bin": "89-394",
+        "n": 611,
+        "chd": 129,
+        "rate_pct": 21.112929623567922,
+        "ci_low": 18.062521347638157,
+        "ci_high": 24.524304095610752
+      }
+    ]
+  },
+  "interactions": [
+    {
+      "pair": "Male sex x Cigarettes per day",
+      "interaction_or": 0.9925,
+      "p_raw": 0.9472,
+      "p_fdr": 0.9472
+    },
+    {
+      "pair": "Male sex x Systolic BP",
+      "interaction_or": 1.2422,
+      "p_raw": 0.0285,
+      "p_fdr": 0.0999
+    },
+    {
+      "pair": "Male sex x Age",
+      "interaction_or": 1.0302,
+      "p_raw": 0.787,
+      "p_fdr": 0.9182
+    },
+    {
+      "pair": "Age x Systolic BP",
+      "interaction_or": 0.959,
+      "p_raw": 0.4296,
+      "p_fdr": 0.6015
+    },
+    {
+      "pair": "Age x Cigarettes per day",
+      "interaction_or": 1.0464,
+      "p_raw": 0.388,
+      "p_fdr": 0.6015
+    },
+    {
+      "pair": "Age x Total cholesterol",
+      "interaction_or": 0.8878,
+      "p_raw": 0.0279,
+      "p_fdr": 0.0999
+    },
+    {
+      "pair": "Diabetes x Glucose",
+      "interaction_or": 1.1162,
+      "p_raw": 0.3509,
+      "p_fdr": 0.6015
+    }
+  ],
+  "nonlinearity": [
+    {
+      "col": "age",
+      "factor": "Age",
+      "p_raw": 0.0126,
+      "p_fdr": 0.1007
+    },
+    {
+      "col": "cigsPerDay",
+      "factor": "Cigarettes per day",
+      "p_raw": 0.0792,
+      "p_fdr": 0.2109
+    },
+    {
+      "col": "totChol",
+      "factor": "Total cholesterol",
+      "p_raw": 0.0918,
+      "p_fdr": 0.2109
+    },
+    {
+      "col": "sysBP",
+      "factor": "Systolic BP",
+      "p_raw": 0.5078,
+      "p_fdr": 0.6253
+    },
+    {
+      "col": "diaBP",
+      "factor": "Diastolic BP",
+      "p_raw": 0.1055,
+      "p_fdr": 0.2109
+    },
+    {
+      "col": "BMI",
+      "factor": "BMI",
+      "p_raw": 0.5472,
+      "p_fdr": 0.6253
+    },
+    {
+      "col": "heartRate",
+      "factor": "Heart rate",
+      "p_raw": 0.8681,
+      "p_fdr": 0.8681
+    },
+    {
+      "col": "glucose",
+      "factor": "Glucose",
+      "p_raw": 0.2332,
+      "p_fdr": 0.3731
+    }
+  ],
+  "correlation_matrix": {
+    "order": [
+      "age",
+      "sysBP",
+      "diaBP",
+      "prevalentHyp",
+      "BPMeds",
+      "BMI",
+      "totChol",
+      "glucose",
+      "diabetes",
+      "prevalentStroke",
+      "heartRate",
+      "education",
+      "male",
+      "currentSmoker",
+      "cigsPerDay"
+    ],
+    "labels": [
+      "Age",
+      "Systolic BP",
+      "Diastolic BP",
+      "Hypertension",
+      "On BP medication",
+      "BMI",
+      "Total cholesterol",
+      "Glucose",
+      "Diabetes",
+      "Previous stroke",
+      "Heart rate",
+      "Education level",
+      "Male sex",
+      "Current smoker",
+      "Cigarettes per day"
+    ],
+    "values": [
+      [
+        1.0,
+        0.39,
+        0.2106,
+        0.308,
+        0.1148,
+        0.1431,
+        0.2901,
+        0.1072,
+        0.0982,
+        0.0582,
+        -0.0091,
+        -0.1804,
+        -0.0312,
+        -0.2169,
+        -0.2155
+      ],
+      [
+        0.39,
+        1.0,
+        0.7847,
+        0.6962,
+        0.2001,
+        0.3124,
+        0.2206,
+        0.113,
+        0.0883,
+        0.0595,
+        0.174,
+        -0.1281,
+        -0.028,
+        -0.1251,
+        -0.1071
+      ],
+      [
+        0.2106,
+        0.7847,
+        1.0,
+        0.614,
+        0.1783,
+        0.3647,
+        0.1837,
+        0.0397,
+        0.0472,
+        0.0466,
+        0.1728,
+        -0.0643,
+        0.0552,
+        -0.1099,
+        -0.0834
+      ],
+      [
+        0.308,
+        0.6962,
+        0.614,
+        1.0,
+        0.2567,
+        0.2777,
+        0.159,
+        0.0761,
+        0.0749,
+        0.0728,
+        0.1366,
+        -0.0866,
+        -0.0082,
+        -0.1072,
+        -0.0948
+      ],
+      [
+        0.1148,
+        0.2001,
+        0.1783,
+        0.2567,
+        1.0,
+        0.0866,
+        0.0652,
+        -0.0009,
+        0.0394,
+        0.0997,
+        0.0012,
+        -0.0058,
+        -0.0444,
+        -0.062,
+        -0.0601
+      ],
+      [
+        0.1431,
+        0.3124,
+        0.3647,
+        0.2777,
+        0.0866,
+        1.0,
+        0.1332,
+        0.0606,
+        0.0655,
+        -0.0041,
+        0.0521,
+        -0.1469,
+        0.1304,
+        -0.167,
+        -0.1351
+      ],
+      [
+        0.2901,
+        0.2206,
+        0.1837,
+        0.159,
+        0.0652,
+        0.1332,
+        1.0,
+        0.0244,
+        0.0275,
+        -0.0058,
+        0.0989,
+        -0.0321,
+        -0.0688,
+        -0.0569,
+        -0.0469
+      ],
+      [
+        0.1072,
+        0.113,
+        0.0397,
+        0.0761,
+        -0.0009,
+        0.0606,
+        0.0244,
+        1.0,
+        0.2213,
+        0.0104,
+        0.1052,
+        -0.011,
+        -0.0206,
+        -0.0678,
+        -0.0787
+      ],
+      [
+        0.0982,
+        0.0883,
+        0.0472,
+        0.0749,
+        0.0394,
+        0.0655,
+        0.0275,
+        0.2213,
+        1.0,
+        0.0099,
+        0.0445,
+        -0.0362,
+        0.0198,
+        -0.0345,
+        -0.0321
+      ],
+      [
+        0.0582,
+        0.0595,
+        0.0466,
+        0.0728,
+        0.0997,
+        -0.0041,
+        -0.0058,
+        0.0104,
+        0.0099,
+        1.0,
+        -0.0119,
+        -0.029,
+        0.0042,
+        -0.0281,
+        -0.0319
+      ],
+      [
+        -0.0091,
+        0.174,
+        0.1728,
+        0.1366,
+        0.0012,
+        0.0521,
+        0.0989,
+        0.1052,
+        0.0445,
+        -0.0119,
+        1.0,
+        -0.0517,
+        -0.1164,
+        0.0774,
+        0.085
+      ],
+      [
+        -0.1804,
+        -0.1281,
+        -0.0643,
+        -0.0866,
+        -0.0058,
+        -0.1469,
+        -0.0321,
+        -0.011,
+        -0.0362,
+        -0.029,
+        -0.0517,
+        1.0,
+        0.0013,
+        0.0228,
+        0.0148
+      ],
+      [
+        -0.0312,
+        -0.028,
+        0.0552,
+        -0.0082,
+        -0.0444,
+        0.1304,
+        -0.0688,
+        -0.0206,
+        0.0198,
+        0.0042,
+        -0.1164,
+        0.0013,
+        1.0,
+        0.2021,
+        0.2868
+      ],
+      [
+        -0.2169,
+        -0.1251,
+        -0.1099,
+        -0.1072,
+        -0.062,
+        -0.167,
+        -0.0569,
+        -0.0678,
+        -0.0345,
+        -0.0281,
+        0.0774,
+        0.0228,
+        0.2021,
+        1.0,
+        0.9332
+      ],
+      [
+        -0.2155,
+        -0.1071,
+        -0.0834,
+        -0.0948,
+        -0.0601,
+        -0.1351,
+        -0.0469,
+        -0.0787,
+        -0.0321,
+        -0.0319,
+        0.085,
+        0.0148,
+        0.2868,
+        0.9332,
+        1.0
+      ]
+    ]
+  }
+}
